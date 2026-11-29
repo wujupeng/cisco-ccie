@@ -1,0 +1,1879 @@
+1-XAA-ZB-CORE#
+099001-XAA-ZB-CORE#
+099001-XAA-ZB-CORE#show interface gigabitEthernet 2/0/4
+Index(dec):36 (hex):24
+GigabitEthernet 2/0/4 is UP  , line protocol is UP
+  Hardware is GigabitEthernet, address is 4c49.68fc.4963 (bia 4c49.68fc.4963)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 2026-11-28 20:08:16
+    Time duration since last link state change: 0 days, 15 hours, 25 minutes, 51 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Bridge attributes:
+    Port-type: trunk
+    Native vlan: 1
+    Allowed vlan lists: 1-4094
+    Active vlan lists: 1-20,30,40,50,60,70,80,90-91,99,118,168
+                       1001-1060
+  Rxload is 3/255, Txload is 1/255
+  Input peak rate: 974565766 bits/sec, at 2026-11-28 20:15:03
+  Output peak rate: 940229735 bits/sec, at 2026-10-28 12:35:39
+   10 seconds input rate 13425319 bits/sec, 1964 packets/sec
+   10 seconds output rate 7038154 bits/sec, 2483 packets/sec
+    34461164119 packets input, 36812882940541 bytes, 0 no buffer, 0 dropped, 0 pause
+    Received 212140724 broadcasts, 0 runts, 0 giants
+    4 input errors, 4 CRC, 0 frame, 0 overrun, 0 abort
+    105994502025 packets output, 26584327071506 bytes, 0 underruns, 0 no buffer, 56126152 dropped, 0 pause
+    0 output errors, 0 collisions, 0 interface resets
+099001-XAA-ZB-CORE#show interface gigabitEthernet 2/0/1
+Index(dec):33 (hex):21
+GigabitEthernet 2/0/1 is UP  , line protocol is UP
+  Hardware is GigabitEthernet, address is 4c49.68fc.4963 (bia 4c49.68fc.4963)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 2026-10-15 07:44:01
+    Time duration since last link state change: 45 days,  3 hours, 50 minutes, 21 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Rxload is 1/255, Txload is 20/255
+  Input peak rate: 767546833 bits/sec, at 2026-09-18 07:43:22
+  Output peak rate: 742463843 bits/sec, at 2026-09-18 07:43:22
+   10 seconds input rate 2986987 bits/sec, 2849 packets/sec
+   10 seconds output rate 82095822 bits/sec, 114056 packets/sec
+    55857880667 packets input, 37366272758730 bytes, 0 no buffer, 0 dropped, 0 pause
+    Received 69559198 broadcasts, 0 runts, 0 giants
+    0 input errors, 0 CRC, 0 frame, 0 overrun, 0 abort
+    80620871211 packets output, 39304477348838 bytes, 0 underruns, 0 no buffer, 33255369 dropped, 0 pause
+    0 output errors, 0 collisions, 0 interface resets
+099001-XAA-ZB-CORE# show interface gigabitEthernet 3/0/1
+Index(dec):65 (hex):41
+GigabitEthernet 3/0/1 is UP  , line protocol is UP
+  Hardware is GigabitEthernet, address is 4c49.68fc.4963 (bia 4c49.68fc.4963)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 2026-10-15 07:46:22
+    Time duration since last link state change: 45 days,  3 hours, 48 minutes, 10 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Rxload is 1/255, Txload is 1/255
+  Input peak rate: 341195506 bits/sec, at 2026-09-29 10:59:46
+  Output peak rate: 795252443 bits/sec, at 2026-09-16 15:02:14
+   10 seconds input rate 382987 bits/sec, 181 packets/sec
+   10 seconds output rate 398225 bits/sec, 226 packets/sec
+    5193470762 packets input, 4080674409180 bytes, 0 no buffer, 0 dropped, 0 pause
+    Received 5861291 broadcasts, 0 runts, 0 giants
+    0 input errors, 0 CRC, 0 frame, 0 overrun, 0 abort
+    36802501680 packets output, 8199668631578 bytes, 0 underruns, 0 no buffer, 7200205 dropped, 0 pause
+    0 output errors, 0 collisions, 0 interface resets
+099001-XAA-ZB-CORE#show interface AggregatePort 10
+Index(dec):97 (hex):61
+AggregatePort 10 is UP  , line protocol is UP
+  Hardware is AggregateLink AggregatePort, address is 4c49.68fc.4963 (bia 4c49.68fc.4963)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 2000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 2026-10-15 07:44:01
+    Time duration since last link state change: 45 days,  3 hours, 50 minutes, 39 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Bridge attributes:
+    Port-type: trunk
+    Native vlan: 1
+    Allowed vlan lists: 1-4094
+    Active vlan lists: 1-20,30,40,50,60,70,80,90-91,99,118,168
+                       1001-1060
+  Aggregate Port Informations:
+        Aggregate Number: 10
+        Name: "AggregatePort 10"
+        Members: (count=2)
+        Lower Limit: 1
+        GigabitEthernet 2/0/1                    Link Status: Up
+        GigabitEthernet 3/0/1                    Link Status: Up
+        Load Balance by: Source IP and Destination IP
+  Rxload is 1/255, Txload is 1/255
+  Input peak rate: 773143873 bits/sec, at 2026-09-18 07:43:27
+  Output peak rate: 985919673 bits/sec, at 2026-10-28 12:35:49
+   10 seconds input rate 3477660 bits/sec, 3148 packets/sec
+   10 seconds output rate 7629374 bits/sec, 7485 packets/sec
+    61051305954 packets input, 41446853771227 bytes, 0 no buffer, 0 dropped, 0 pause
+    Received 75420340 broadcasts, 0 runts, 0 giants
+    0 input errors, 0 CRC, 0 frame, 0 overrun, 0 abort
+    117423225522 packets output, 47504036474747 bytes, 0 underruns, 0 no buffer, 40455574 dropped, 0 pause
+    0 output errors, 0 collisions, 0 interface resets
+099001-XAA-ZB-CORE#
+
+
+
+099142_S2906-48GT4MS-L#
+099142_S2906-48GT4MS-L#show interface gigabitEthernet 0/47
+Index(dec):49 (hex):31
+GigabitEthernet 0/47 is UP  , line protocol is UP
+  Hardware is Broadcom GigabitEthernet, address is 9cce.88dc.8e2f (bia 9cce.88dc.8e2f)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Keepalive interval is 10 sec , set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 1970-05-06 02:24:27
+    Time duration since last link state change: 0 days, 15 hours, 27 minutes, 26 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Bridge attributes:
+    Port-type: trunk
+    Native vlan: 1
+    Allowed vlan lists: 1-4094
+    Active vlan lists: 1-4000
+  Rxload is 2/255, Txload is 2/255
+  Input peak rate: 526985336 bits/sec, at 1970-05-06 13:05:28
+  Output peak rate: 1037780823 bits/sec, at 1970-05-06 02:31:16
+   10 seconds input rate 9448947 bits/sec, 2528 packets/sec
+   10 seconds output rate 11393441 bits/sec, 1766 packets/sec
+    908589135 packets input, 191481533553 bytes, 0 no buffer, 0 dropped
+    Received 608526151 broadcasts, 0 runts, 0 giants
+    1 input errors, 1 CRC, 0 frame, 0 overrun, 0 abort
+    423491410 packets output, 553718401290 bytes, 0 underruns , 330003 dropped
+    0 output errors, 0 collisions, 0 interface resets
+099142_S2906-48GT4MS-L#show interface gigabitEthernet 0/45
+Index(dec):47 (hex):2f
+GigabitEthernet 0/45 is UP  , line protocol is UP
+  Hardware is Broadcom GigabitEthernet, address is 9cce.88dc.8e2f (bia 9cce.88dc.8e2f)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Keepalive interval is 10 sec , set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 1970-05-06 16:11:22
+    Time duration since last link state change: 0 days,  1 hours, 40 minutes, 39 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Bridge attributes:
+    Port-type: trunk
+    Native vlan: 1
+    Allowed vlan lists: 1-4094
+    Active vlan lists: 1-4000
+  Rxload is 1/255, Txload is 1/255
+  Input peak rate: 743070113 bits/sec, at 1970-05-06 15:27:01
+  Output peak rate: 520365110 bits/sec, at 1970-05-06 13:05:28
+   10 seconds input rate 237506 bits/sec, 180 packets/sec
+   10 seconds output rate 403543 bits/sec, 277 packets/sec
+    5603528 packets input, 4116419762 bytes, 0 no buffer, 0 dropped
+    Received 53969 broadcasts, 0 runts, 0 giants
+    0 input errors, 0 CRC, 0 frame, 0 overrun, 0 abort
+    677378785 packets output, 67543362835 bytes, 0 underruns , 96286 dropped
+    0 output errors, 0 collisions, 0 interface resets
+099142_S2906-48GT4MS-L#show mac-address-table
+Vlan        MAC Address          Type     Interface                      Time
+----------  -------------------- -------- ------------------------------ --------------------
+   1        105f.029e.55b8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   1        105f.02a5.31bf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   1        105f.02b0.6450       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        105f.02b0.6451       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:38
+   1        4c49.68fc.4963       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   1        58b4.bb89.e580       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        58b4.bb89.e581       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        7042.d35a.baa6       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:24
+   1        7042.d35a.baa7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:24
+   1        8005.88db.7e4b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        984a.6bc5.4993       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+   1        984a.6bc5.49ad       DYNAMIC  GigabitEthernet 0/40           1970-5-6 2:10:29
+   1        984a.6bc5.49bd       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   1        984a.6bc5.49c7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        984a.6bc5.4a8b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   1        984a.6bc5.4aaf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        9c2b.a678.9ade       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:30
+   1        9c2b.a67c.d9bc       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   1        9c2b.a67c.ea3c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        9c2b.a6a1.1b04       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        c470.abc7.3ebe       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:39
+   1        c8cd.5523.a4ce       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        c8cd.55b6.acd4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   1        c8cd.55b6.aff4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   1        d431.275a.f83e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   1        d431.27ff.9558       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        d431.27ff.956e       DYNAMIC  GigabitEthernet 0/36           1970-5-6 2:24:09
+   1        d431.27ff.95ee       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+   1        d431.27ff.9aae       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        d431.27ff.9b12       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:23
+   1        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:32
+   1        e05d.54f7.0ae7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   1        e05d.54f7.262c       DYNAMIC  GigabitEthernet 0/36           1970-5-6 2:24:12
+   1        e05d.54f7.262d       DYNAMIC  GigabitEthernet 0/36           1970-5-6 2:24:15
+   1        e05d.54f7.2636       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   1        e05d.54f7.2637       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   1        e05d.54f7.2642       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:25
+   1        e05d.54f7.2643       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:22
+   1        e05d.54f7.2644       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   1        e05d.54f7.2645       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:32
+   1        e05d.54f7.264e       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:25
+   1        e05d.54f7.264f       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:27
+   1        e05d.54f7.265a       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:06
+   1        e05d.54f7.265b       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:16
+   1        e05d.54f7.2672       DYNAMIC  GigabitEthernet 0/33           1970-5-6 2:25:05
+   1        e05d.54f7.2673       DYNAMIC  GigabitEthernet 0/33           1970-5-6 2:25:04
+   1        e05d.54f7.267c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:31
+   1        e05d.54f7.267d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:30
+   1        e05d.54f7.268e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   1        e05d.54f7.268f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:31
+   1        e05d.54f7.2692       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:57
+   1        e05d.54f7.2698       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:30
+   1        e05d.54f7.2699       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:37
+   1        e05d.54f7.27b2       DYNAMIC  GigabitEthernet 0/33           1970-5-6 2:25:01
+   1        e05d.54f7.27b3       DYNAMIC  GigabitEthernet 0/33           1970-5-6 2:25:10
+   1        e05d.54f7.27f8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   1        e05d.54f7.27f9       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:34
+   1        e05d.54f7.292c       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+   1        e05d.54f7.292d       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:17
+   1        e05d.54f7.2958       DYNAMIC  GigabitEthernet 0/37           1970-5-6 2:22:20
+   1        e05d.54f7.be84       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+   1        e05d.54f7.be85       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:35
+   1        ecb9.706f.3ff5       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   2        000e.c64a.6ea9       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+   2        0022.463b.8936       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:43
+   2        0077.2601.1387       DYNAMIC  GigabitEthernet 0/43           1970-5-6 17:24:26
+   2        009e.1e0e.dec4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   2        00e0.4c4a.5510       DYNAMIC  GigabitEthernet 0/47           1970-5-6 3:37:19
+   2        04bf.1b94.acd8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:03
+   2        2088.108b.e764       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:14:57
+   2        2432.ae69.3405       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:41
+   2        3404.9e5f.a977       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:36:45
+   2        3404.9e5f.ad13       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:39:46
+   2        3404.9e5f.b2ad       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:39:36
+   2        3404.9e5f.b43f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:39:42
+   2        3404.9e5f.b95b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:52:03
+   2        3404.9e5f.be2f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:08
+   2        3404.9e5f.c3ba       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:39:46
+   2        484d.7e9e.ef05       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:54
+   2        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   2        4cd7.179a.be0e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   2        509a.4c63.f73a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:54:26
+   2        5405.db7c.aa5a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:41
+   2        6c2b.5985.43ff       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:42:10
+   2        6c3c.8c1a.949b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:41
+   2        6c3c.8c1a.94f3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:44:56
+   2        6c3c.8c4b.6419       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:56
+   2        7042.d35a.baa6       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   2        70b5.e85f.12a4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:01
+   2        70b5.e86e.f933       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:51
+   2        8494.590d.04b8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   2        8cec.4b87.1034       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:55
+   2        8cec.4bcc.5b1b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:56
+   2        908d.6e8a.424b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:30:14
+   2        9cc7.d15b.2ccb       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:10:15
+   2        a42a.95d9.09c5       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:09
+   2        b07b.252b.ad57       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:11
+   2        b083.fe6f.d6e8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 14:19:40
+   2        b4a8.98e2.8a41       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:26
+   2        bc5e.3323.f459       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:23
+   2        c025.a59a.1a70       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:12
+   2        d046.0c86.2baa       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:59
+   2        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:35
+   2        fc4c.ea2b.3291       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:56
+   3        04ee.cd2d.433b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:42
+   3        04ee.cd2d.49bf       DYNAMIC  GigabitEthernet 0/1            1970-1-1 0:01:49
+   3        04ee.cd33.824f       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:10
+   3        04ee.cd3f.a97b       DYNAMIC  GigabitEthernet 0/4            1970-1-12 21:22:41
+   3        083b.c167.f4d4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        083b.c1d5.dd32       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        08cc.8107.c75c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        08cc.8118.613c       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:03
+   3        08cc.8136.d10d       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:53
+   3        08cc.81ed.e1cb       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        08cc.81ed.e1d7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:20
+   3        08cc.81ed.e1dc       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:55
+   3        08cc.81ed.e1de       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:18
+   3        08cc.81ed.e1e1       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:22
+   3        08cc.81ed.e1ec       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:50
+   3        08cc.81ed.e66e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        08cc.81ed.e6a4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        08cc.81ed.e716       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:48
+   3        08cc.81ed.e7a6       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:41
+   3        08cc.81ed.e7be       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:50
+   3        08cc.81ed.e7cc       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        08cc.81ed.e7df       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        08cc.81ed.e7f9       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:54
+   3        08cc.81ed.e802       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:27:59
+   3        08cc.81ed.e805       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:29:18
+   3        08cc.81ed.e806       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:23
+   3        08cc.81ed.e809       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:57
+   3        08cc.81ed.e80a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        08cc.81ed.e80b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        08cc.81ed.e80c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        08cc.81ed.e812       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:57
+   3        08cc.81ed.e815       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:27:58
+   3        08cc.81ed.e818       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:27:12
+   3        08cc.81ed.e819       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        08cc.81ed.e81e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        08cc.81ed.e824       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        0c75.d294.46e9       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        0c75.d294.4707       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:20
+   3        0c75.d294.4708       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        0c75.d294.4711       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        0c75.d294.4712       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        0c75.d294.4713       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        0c75.d294.4716       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:44
+   3        0c75.d294.4732       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        0c75.d2c1.5cda       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:30:10
+   3        0c75.d2c1.5cdb       DYNAMIC  GigabitEthernet 0/47           1970-5-6 3:03:50
+   3        2ca5.9c69.da35       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        2ca5.9c69.da38       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        2ca5.9c69.da44       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        2ca5.9c69.da45       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        2ca5.9c69.da7f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        2ca5.9c69.da8b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        2ca5.9c69.da90       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:07
+   3        2ca5.9c69.da92       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        2ca5.9c69.da99       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        40ac.bf46.079e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:22
+   3        40ac.bf46.07ff       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:23
+   3        40ac.bfa4.eb35       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        40ac.bfa4.eb37       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:27:10
+   3        40ac.bfa4.eb3d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:35
+   3        40ac.bfa4.eb43       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:37
+   3        40ac.bfa4.eb44       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        40ac.bfa4.eb5b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        40ac.bfa4.eb72       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:26
+   3        40ac.bfa4.eb73       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:25
+   3        40ac.bfa4.eb76       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:48
+   3        40ac.bfa4.eb7d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:27:30
+   3        40ac.bfa4.eb90       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        40ac.bfa4.eb91       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        40ac.bfa4.eb9c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        40ac.bfa4.eb9e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:05
+   3        40ac.bfa4.eba2       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        40ac.bfa4.eba3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:58
+   3        40ac.bfa4.eba4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:21
+   3        40ac.bfa4.ebb3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:29:16
+   3        40ac.bfb4.9fb2       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:27:11
+   3        40ac.bfb4.a007       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:57
+   3        40ac.bfb4.a0a0       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:47
+   3        40ac.bfb4.a0ad       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        40ac.bfb4.a0b3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        40ac.bfb4.a0cd       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:16
+   3        40ac.bfb4.a0cf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:05
+   3        40ac.bfb4.a0e1       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:10
+   3        40ac.bfb4.a0e2       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        40ac.bfb4.a135       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+   3        548c.8133.5e75       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        548c.813d.b360       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:49
+   3        743f.c297.e04c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        743f.c297.e172       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:30:10
+   3        743f.c297.e192       DYNAMIC  GigabitEthernet 0/47           1970-5-6 3:03:50
+   3        743f.c297.e1a7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:30:08
+   3        743f.c297.e1aa       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:30:09
+   3        743f.c297.e283       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:30:09
+   3        743f.c297.e29f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:30:09
+   3        743f.c297.e2a0       DYNAMIC  GigabitEthernet 0/47           1970-5-6 3:18:15
+   3        743f.c297.e2c1       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        743f.c2a1.319f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:30:09
+   3        743f.c2a1.31a2       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:30:09
+   3        807c.6200.2053       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        807c.625c.0db7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:27:10
+   3        807c.625c.0db8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:21
+   3        807c.625c.0db9       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:54
+   3        807c.625c.0dbb       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        807c.625c.0dbd       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:18
+   3        807c.625c.0dbe       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:21
+   3        807c.625c.0dbf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:35
+   3        807c.625c.0dc0       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:19
+   3        88de.39c4.2736       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   3        88de.39c6.5d6d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+   3        88de.39c6.5edb       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:08
+   3        88de.39c6.5ee9       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:09
+   3        88de.39c6.5ef1       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:56
+   3        88de.39d6.a143       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:24:39
+   3        88de.39f3.4889       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:54
+   3        88de.39f6.ca62       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        88de.39fa.a07e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        bc9b.5e73.ce1c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:20
+   3        bc9b.5e73.ce41       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        bc9b.5e73.ce42       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:54
+   3        cc13.f314.8bb6       DYNAMIC  GigabitEthernet 0/7            1970-4-16 20:35:53
+   3        cc13.f326.6c18       DYNAMIC  GigabitEthernet 0/8            1970-4-16 17:25:40
+   3        cc13.f331.55f7       DYNAMIC  GigabitEthernet 0/6            1970-4-5 21:05:17
+   3        dc07.f84f.5a37       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   3        dc07.f8a7.5551       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        dc07.f8b9.1113       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:57
+   3        ecc8.9cba.dcc4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        fc9f.fd5e.fd4b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        fc9f.fd5e.fd55       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        fc9f.fd5e.fd57       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        fc9f.fd5e.fd5b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:32
+   3        fc9f.fd5e.fd5e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:25
+   3        fc9f.fd5e.fd5f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        fc9f.fd5e.fde2       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:03
+   3        fc9f.fd9d.78d6       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:27:26
+   3        fc9f.fd9d.78d7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   3        fc9f.fd9d.78e2       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:04
+   4        0024.d643.1c40       DYNAMIC  GigabitEthernet 0/44           1970-5-6 8:14:12
+   4        0026.c686.5e9b       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+   4        0895.2a0d.5f2c       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:10
+   4        0e28.ca68.8854       DYNAMIC  GigabitEthernet 0/47           1970-5-6 12:57:16
+   4        1275.bddd.0298       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:49:38
+   4        220e.f151.a92e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:41:50
+   4        2c98.1175.40cd       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:21:21
+   4        30f6.efd2.f0f0       DYNAMIC  GigabitEthernet 0/47           1970-5-6 14:01:54
+   4        3ca9.f487.ffd0       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:06
+   4        3e4b.fa36.6527       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:41:40
+   4        40ac.bf2b.ea35       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   4        40ac.bf2c.39ef       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   4        40ac.bf2c.39f7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:35
+   4        4209.fbc4.196e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:16:50
+   4        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+   4        4c82.a949.8be3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:36
+   4        52ab.2f8e.9c77       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:46
+   4        62bf.2f2f.32b7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:10
+   4        6616.31a1.10aa       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:13:07
+   4        66a3.e3ea.5e2d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:11
+   4        66a3.e3ea.5e2f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   4        66a3.e3eb.9911       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   4        6aca.43b0.f90e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:27:22
+   4        9228.7d4d.a3ca       DYNAMIC  GigabitEthernet 0/47           1970-5-6 12:11:53
+   4        9291.798f.01d1       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:28:09
+   4        985f.4150.28dc       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:02:07
+   4        9eaf.aeb2.dec0       DYNAMIC  GigabitEthernet 0/44           1970-5-6 16:41:16
+   4        a653.452a.213a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:31:28
+   4        ac1c.2663.e134       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:30
+   4        ac1c.2663.ed96       DYNAMIC  GigabitEthernet 0/48           1970-5-6 16:10:06
+   4        b0c0.90ad.21bb       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:28:00
+   4        b6b6.0cc1.37aa       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:30:13
+   4        b8f7.75de.9e0f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:38:08
+   4        ca11.5ab6.6f69       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:32
+   4        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:33
+   4        e075.269a.4438       DYNAMIC  GigabitEthernet 0/48           1970-5-6 16:57:46
+   4        e288.23a8.0b56       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:55:03
+   4        e2ac.c5d9.0c02       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:18:18
+   4        f624.6c3e.b04c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:30:51
+   4        fece.21c5.86dd       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+   5        4c49.68ec.be56       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   5        4c49.68ec.d069       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   5        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   5        5869.6ce9.17ee       DYNAMIC  GigabitEthernet 0/48           1970-5-6 2:10:32
+   5        8005.8813.eade       DYNAMIC  GigabitEthernet 0/48           1970-5-6 1:57:40
+   5        8005.8813.ef56       DYNAMIC  GigabitEthernet 0/48           1970-5-6 1:57:40
+   5        8005.8861.545a       DYNAMIC  GigabitEthernet 0/48           1970-5-6 1:57:39
+   5        8005.8861.5478       DYNAMIC  GigabitEthernet 0/48           1970-5-6 1:57:40
+   5        8005.8861.5487       DYNAMIC  GigabitEthernet 0/48           1970-5-6 1:57:40
+   5        8005.8861.54c8       DYNAMIC  GigabitEthernet 0/48           1970-5-6 1:57:43
+   5        8005.886a.bb21       DYNAMIC  GigabitEthernet 0/48           1970-5-6 2:10:34
+   5        88de.39b3.04ad       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:33
+   5        984a.6bac.3062       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   5        984a.6bac.312d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   5        9c2b.a626.dbba       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:41:11
+   5        9c2b.a626.dbfb       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:56
+   5        9c2b.a626.dc2d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:48:07
+   5        9c2b.a626.dc41       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:07
+   5        9c2b.a64f.39f4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:11
+   5        9c2b.a651.9b64       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:12
+   5        9c2b.a651.9cc2       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:37:47
+   5        9c2b.a66f.e6d3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:35:42
+   5        9c2b.a66f.ebe7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:44
+   5        9c2b.a66f.ebf1       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:47
+   5        9c2b.a6d5.fc5b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   5        9c2b.a6d5.fce0       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   5        c0b8.e608.eacf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:26
+   5        c0b8.e609.f210       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:25
+   5        c0b8.e6c3.7249       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:30
+   5        c0b8.e6c3.7921       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:36
+   5        c0b8.e6c3.7945       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:49:57
+   5        c0b8.e6c3.79b1       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:45
+   5        c0b8.e6c3.79e7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:54
+   5        c0b8.e6c3.7a17       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:49:57
+   5        c0b8.e6c3.7a2f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:41
+   5        c0b8.e6c3.7a53       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:42:15
+   5        c0b8.e6c3.7a5f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:52
+   5        c0b8.e6c3.7a65       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:50
+   5        c0b8.e6c3.7a89       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:49:14
+   5        c0b8.e6c3.7aa1       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:33
+   5        c0b8.e6c3.7aad       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:05
+   5        c0b8.e6c3.7ab3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:18
+   5        c0b8.e6c3.7acb       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:36:35
+   5        c0b8.e6c3.7ae9       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:36:37
+   5        c470.abab.8e1e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:48:57
+   5        c470.abab.8e23       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:20
+   5        c470.abab.8e3c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:15
+   5        c470.abab.8e55       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:53
+   5        c470.abab.8e64       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:36:10
+   5        c470.abb7.4e98       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+   5        c470.abb7.4f04       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:06
+   5        c470.abb7.4f22       DYNAMIC  GigabitEthernet 0/48           1970-5-6 1:57:42
+   5        c470.abb7.4f3a       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+   5        c470.abb7.4f40       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+   5        c470.abb7.4f46       DYNAMIC  GigabitEthernet 0/48           1970-5-6 1:57:40
+   5        c470.abb7.4f4c       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:06
+   5        c470.abb7.4fb2       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+   5        c470.abb7.4fe8       DYNAMIC  GigabitEthernet 0/48           1970-5-6 2:10:33
+   5        c470.abb7.506c       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+   5        c470.abb7.5072       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+   5        c470.abb7.5090       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+   5        c470.abb7.5096       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:06
+   5        c470.abb7.50a2       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:36
+   5        c8cd.55b1.25f9       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:01
+   5        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   5        e05d.5489.46f8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   5        e05d.5489.475a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+   5        e05d.5489.520b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+   5        e05d.5489.5315       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+   5        e05d.5489.53e7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   5        e05d.5489.550d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   5        e05d.5489.55f4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+   5        e05d.5499.be72       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:36:39
+   5        e05d.549a.4116       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:59
+   5        e05d.54d0.3586       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:36:41
+   5        e05d.54d0.3a8a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:17
+   5        e05d.54d0.3cee       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:36:39
+   5        e05d.54d0.3d1e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:41
+   5        e05d.54d0.3d2a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:41
+   5        ecb9.708f.0354       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:35:27
+   5        ecb9.70e6.dec0       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:31
+   5        f074.8dde.11eb       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:52:10
+  10        00e9.3a19.5d9c       DYNAMIC  GigabitEthernet 0/48           1970-5-6 16:09:34
+  10        0468.743f.3621       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:10
+  10        060d.3994.3e96       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:33
+  10        0ca6.4c60.c492       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:31
+  10        0ca6.4c60.fe78       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  10        0ca6.4c71.529c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:35
+  10        122f.7548.ca70       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:43:20
+  10        1255.5b8c.18fe       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:01
+  10        245a.5fe4.924a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:36
+  10        2c18.75a9.f9b7       DYNAMIC  GigabitEthernet 0/48           1970-5-6 4:48:41
+  10        3005.0513.3a6c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:53:40
+  10        303a.641e.d6fb       DYNAMIC  GigabitEthernet 0/47           1970-5-6 14:07:23
+  10        38b1.db76.4981       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:14:45
+  10        3c55.7689.b975       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:18
+  10        42e6.57d1.25d2       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:37:02
+  10        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+  10        4cd5.772b.b405       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:03:52
+  10        4ceb.4255.7d87       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:08
+  10        502b.7310.08dc       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:27
+  10        5264.fb7e.051e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:35
+  10        5cff.ff24.f475       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  10        6204.78e1.1c99       DYNAMIC  GigabitEthernet 0/48           1970-5-6 16:09:31
+  10        6c1f.f78b.36e8       DYNAMIC  GigabitEthernet 0/44           1970-5-6 15:37:43
+  10        6c1f.f78c.7055       DYNAMIC  GigabitEthernet 0/44           1970-5-6 15:37:44
+  10        6c1f.f7a4.b247       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:52
+  10        7c71.7614.1486       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:27:53
+  10        7c71.7615.3d97       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:27:48
+  10        7c71.761a.4a48       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:45:54
+  10        7c71.7641.4947       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:58
+  10        80a5.89c4.4b73       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  10        92ee.f7c2.2f3e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:48:38
+  10        9698.3245.f713       DYNAMIC  GigabitEthernet 0/47           1970-5-6 13:41:17
+  10        98f1.123b.981b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+  10        a088.692c.c07c       DYNAMIC  GigabitEthernet 0/44           1970-5-6 16:30:55
+  10        ac1c.2663.e156       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:32
+  10        b278.6a66.d99d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 14:12:42
+  10        bc2b.02ff.4f54       DYNAMIC  GigabitEthernet 0/48           1970-5-6 16:09:07
+  10        c02e.df5e.c5c9       DYNAMIC  GigabitEthernet 0/47           1970-5-6 14:54:08
+  10        c2fd.6d7d.e432       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:11:30
+  10        c447.4ed6.5993       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:53:40
+  10        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:34
+  10        f042.1c9c.6fd0       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:48:05
+  10        f816.5468.3aa8       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:13:33
+  11        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:05:38
+  20        0015.0065.995d       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  20        0016.ea57.eebc       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:37
+  20        0024.2ba9.9ddc       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:06:15
+  20        0025.d3ec.1d4d       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:15
+  20        0026.c686.2f44       DYNAMIC  GigabitEthernet 0/48           1970-5-6 14:45:07
+  20        0072.ee6e.23d7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:56:27
+  20        04d3.b031.32b0       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:15
+  20        067c.29d1.39d6       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:32:48
+  20        0ca6.4c2f.0f8c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+  20        0ca6.4c2f.54ee       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+  20        0ca6.4c60.d1a7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:31
+  20        0cee.e6b5.7475       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:27
+  20        0e6e.9cdc.1543       DYNAMIC  GigabitEthernet 0/48           1970-5-6 17:50:45
+  20        1abf.270d.5eaa       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:28:48
+  20        1ee0.320e.528f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:32
+  20        204e.f692.6e6f       DYNAMIC  GigabitEthernet 0/44           1970-5-6 16:54:27
+  20        22e8.821b.e132       DYNAMIC  GigabitEthernet 0/44           1970-5-6 14:25:09
+  20        2606.5964.0b8a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:09:00
+  20        261a.31f1.07b4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:27:42
+  20        286b.35fa.8bf1       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:52
+  20        287b.1146.a1dd       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:35:09
+  20        28c5.c81a.4226       DYNAMIC  GigabitEthernet 0/48           1970-5-6 16:09:42
+  20        2ecd.36cb.0375       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:14
+  20        3094.35ce.aafd       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:16:29
+  20        3404.9e5f.a976       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:40:09
+  20        3612.4f79.a8ab       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:41:47
+  20        3c0a.f33d.088f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 14:22:49
+  20        3cc5.dd4b.a08a       DYNAMIC  GigabitEthernet 0/44           1970-5-6 3:08:09
+  20        3cc5.dd4b.a0ae       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+  20        409c.a72c.8d74       DYNAMIC  GigabitEthernet 0/48           1970-5-6 17:52:03
+  20        409c.a72c.90fe       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:08
+  20        40a5.ef5b.017a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:43:21
+  20        42e7.84c1.441f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:55
+  20        44fa.6600.8337       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:36
+  20        4851.b702.7187       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+  20        4851.b719.9f74       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:43:01
+  20        48e7.dae6.d67c       DYNAMIC  GigabitEthernet 0/44           1970-5-6 3:37:07
+  20        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+  20        4c77.cb0f.fa5f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 12:58:30
+  20        4cf5.dccb.93c2       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+  20        4cf5.dcef.93be       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  20        500f.f57c.1ff4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:36:45
+  20        5028.4a28.77bf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:47
+  20        52ef.8ac4.e3e8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:55
+  20        54d6.0d36.804c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:32
+  20        54d6.0d36.82c4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:31
+  20        54d6.0d36.89b7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  20        54d6.0d36.9d8c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:33
+  20        54d6.0d37.c2bb       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  20        5841.20a0.d9b2       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  20        5841.20a1.514c       DYNAMIC  GigabitEthernet 0/48           1970-5-6 8:13:32
+  20        60a3.e3dd.3edd       DYNAMIC  GigabitEthernet 0/48           1970-5-6 16:09:31
+  20        60f2.6202.34bf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:00
+  20        6260.f8ac.c327       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:33:39
+  20        6269.a471.135e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:41:29
+  20        6aca.cd66.f070       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:48:40
+  20        6c1f.f783.6ffa       DYNAMIC  GigabitEthernet 0/44           1970-5-6 3:03:14
+  20        6c1f.f78b.37a7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:48:58
+  20        6c1f.f78b.386b       DYNAMIC  GigabitEthernet 0/44           1970-5-6 12:51:58
+  20        6e0c.ce24.cec8       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:09:34
+  20        70a6.bd61.ec86       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:49:41
+  20        72d3.6e7f.9d31       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:08
+  20        7439.8972.889a       DYNAMIC  GigabitEthernet 0/48           1970-5-6 6:13:13
+  20        7470.fdf2.661f       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:06
+  20        7a78.dfd4.1dd5       DYNAMIC  GigabitEthernet 0/44           1970-5-6 16:20:52
+  20        7c5c.f8e3.dd4d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:44
+  20        7c5c.f8ee.a93a       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:50:12
+  20        7c71.7610.aa5b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:29
+  20        7c71.7615.3f26       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:45:28
+  20        7c71.7615.3f3d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 14:41:43
+  20        7c71.7616.64d4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:40:59
+  20        7c71.7616.937b       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:39:30
+  20        7c71.7641.484a       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:41:24
+  20        7c71.7642.7170       DYNAMIC  GigabitEthernet 0/44           1970-5-6 15:54:34
+  20        7e84.c967.6f39       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:28:41
+  20        7ec1.2a14.2603       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:57:44
+  20        7ef2.dd89.b2ca       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:27:34
+  20        802a.f673.0baa       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:19:59
+  20        8086.f290.b68b       DYNAMIC  GigabitEthernet 0/48           1970-5-6 2:46:40
+  20        820c.2823.3ecd       DYNAMIC  GigabitEthernet 0/44           1970-5-6 15:57:49
+  20        88f4.da7b.68ad       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  20        92a0.72d3.b911       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:26:29
+  20        963d.2573.44a9       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:11:08
+  20        98f1.123b.6210       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:31
+  20        9c30.5bad.fd7b       DYNAMIC  GigabitEthernet 0/48           1970-5-6 11:31:24
+  20        9c47.823b.056a       DYNAMIC  GigabitEthernet 0/48           1970-5-6 16:08:46
+  20        9c47.82ed.61d2       DYNAMIC  GigabitEthernet 0/48           1970-5-6 16:09:17
+  20        9cb6.d0f7.a1cf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 14:45:04
+  20        9eb8.82c2.1b8f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:41:57
+  20        a0a8.cdc2.fa88       DYNAMIC  GigabitEthernet 0/44           1970-5-6 7:10:37
+  20        a8a0.9262.7107       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:33
+  20        aaa2.49cd.3a22       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:19
+  20        ac1c.2663.b924       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+  20        b256.57be.3bc3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:03
+  20        b89a.2aa0.a415       DYNAMIC  GigabitEthernet 0/44           1970-5-6 16:49:14
+  20        b8f7.75d8.2fcf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:20
+  20        b8f7.75d8.3902       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+  20        b8f7.75de.715a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 8:38:16
+  20        be44.c2dc.c0ee       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:42
+  20        c02e.df5f.d193       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:37
+  20        c24e.a2e2.776f       DYNAMIC  GigabitEthernet 0/48           1970-5-6 17:23:30
+  20        c6f0.6911.d9b8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:07:20
+  20        c834.8e55.93ca       DYNAMIC  GigabitEthernet 0/47           1970-5-6 8:40:17
+  20        c8a3.e822.79dd       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:49
+  20        cc03.fae5.28bd       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:28:07
+  20        cc15.31c9.9c9e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:30
+  20        d039.57a0.1a25       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:36:07
+  20        d0a4.6ffb.68a6       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:45:33
+  20        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:35
+  20        d8b3.2f96.d595       DYNAMIC  GigabitEthernet 0/44           1970-5-6 14:57:33
+  20        d8fc.9329.6ee0       DYNAMIC  GigabitEthernet 0/48           1970-5-6 2:05:49
+  20        d8fc.93bb.8893       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:37:32
+  20        d8fc.93e6.8a43       DYNAMIC  GigabitEthernet 0/44           1970-5-6 12:22:26
+  20        de65.ec6e.8fb5       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:49:13
+  20        e08c.fe03.e844       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:14
+  20        e08c.fe03.e988       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:54
+  20        e08c.fe06.1944       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:08
+  20        e0e2.585b.95c8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:01
+  20        e441.d4fe.02a3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:44:28
+  20        e865.3822.7e55       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:15
+  20        e8bf.b8e3.8771       DYNAMIC  GigabitEthernet 0/47           1970-5-6 12:58:30
+  20        ec56.23fe.3c8c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 12:34:39
+  20        ec8e.7715.ce21       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:12:45
+  20        ec9c.3229.69da       DYNAMIC  GigabitEthernet 0/48           1970-5-6 16:09:27
+  20        f0a6.54ad.607d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:55
+  20        f0a6.54e6.3b8f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:35:20
+  20        f27d.35ed.6e96       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:28:46
+  20        f2ff.e07e.894a       DYNAMIC  GigabitEthernet 0/48           1970-5-6 17:47:28
+  20        f664.fee2.31bc       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:40
+  20        f816.5406.f711       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:49:30
+  20        f816.54b0.761a       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:00:08
+  20        fae2.c668.bdfe       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:40:50
+  20        faeb.2c7b.cea4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:26:14
+  20        fea7.6bc7.6211       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:40:03
+  30        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:45
+  60        0000.c01f.3bf6       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  60        000c.2905.82fd       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:35:58
+  60        000c.293a.7771       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:53
+  60        000e.c630.00b5       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:21
+  60        000e.c630.00d1       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  60        000e.c64a.6f6c       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+  60        000e.c64a.d48f       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  60        000e.c64a.d4a9       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  60        000e.c64a.d509       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:08
+  60        0013.2112.1ed3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:44:13
+  60        0013.2112.1ee4       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:12
+  60        0019.d1c0.6e8e       DYNAMIC  GigabitEthernet 0/36           1970-5-6 2:24:20
+  60        0030.180b.0df3       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:56
+  60        0030.180b.1d9a       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:06:02
+  60        0030.181a.00ae       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:08
+  60        0030.1859.2240       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  60        0090.30f0.0dc8       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:21
+  60        00e0.0afd.9246       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+  60        00e0.238f.6690       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+  60        00e0.2390.b07c       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:08
+  60        00e0.2394.905f       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  60        00e0.4c43.953c       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:23
+  60        00e0.4c44.a81d       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  60        00e0.4c52.4528       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:21
+  60        00e0.4c54.ef65       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:53
+  60        00e0.4c5a.b5ad       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:21
+  60        00e0.4c5a.b620       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:10
+  60        00e0.4c66.1ab0       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+  60        00e0.4c92.0b6d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:05
+  60        00e0.4ca1.8714       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+  60        00e0.4ca1.8760       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:45
+  60        00e0.4ca1.9ae1       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:24
+  60        00e0.4ca1.9bca       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:24:52
+  60        00e0.4ca1.9bd5       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:23
+  60        00e0.4ca1.9bda       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:23
+  60        00e0.4ca1.f32c       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:23
+  60        00e0.4cf1.cf95       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:23
+  60        00e0.b466.7a79       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+  60        00e0.b466.7a90       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  60        00e0.b466.7a9d       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:06:26
+  60        00e0.b466.7aa2       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:08
+  60        00e2.6913.4649       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:23
+  60        00e2.6915.f383       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:22
+  60        00e2.6917.19ec       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:56
+  60        00e2.6917.1aa3       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:23
+  60        00e2.6917.1b94       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:29
+  60        00e2.692b.99cd       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:57
+  60        00f1.f31e.b3c4       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:18
+  60        042b.5808.b978       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:44:12
+  60        042b.5889.ab77       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:25
+  60        042b.5889.cbb7       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:06
+  60        04bf.1b99.de3a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:21:16
+  60        2088.10b9.4330       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:09
+  60        2088.10bc.e20f       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:39
+  60        2426.42f7.562e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:03:01
+  60        2c53.4a1a.c7f3       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:28:46
+  60        2c53.4a1c.746f       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:21
+  60        2c53.4a1c.74d4       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:21
+  60        2c53.4a1c.8acf       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:24
+  60        3404.9e66.24d9       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:52
+  60        3404.9e6b.ddfc       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:19
+  60        3417.ebef.ec07       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:48:16
+  60        341a.4c02.89df       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:21
+  60        341a.4c03.f90f       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:08
+  60        341a.4c04.f7e5       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:06
+  60        341a.4c04.f7e8       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  60        341a.4d49.8e59       DYNAMIC  GigabitEthernet 0/36           1970-5-6 2:24:10
+  60        4445.6f08.e440       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  60        4445.6f15.8d42       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:08
+  60        4445.6f18.3702       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:19
+  60        4802.2ad1.25fc       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:30:35
+  60        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+  60        4cd7.177e.c260       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:52
+  60        60be.b400.d1f7       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:13
+  60        6c3c.8c1a.9392       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:22:47
+  60        6c3c.8c77.24e6       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:17
+  60        6c3c.8c77.25d6       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  60        6c3c.8c91.f345       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:47
+  60        84ba.3b13.babb       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:54
+  60        9009.d03c.61e1       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:32
+  60        908d.6ebf.be9c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+  60        908d.6ebf.be9d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  60        90b1.1c14.c40b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:42
+  60        988b.0a91.2a04       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:58
+  60        9c2b.a678.9adf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  60        b885.84bf.7499       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:40:58
+  60        c400.ad9c.dc98       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:08
+  60        cc82.7fcd.3370       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:26:13
+  60        cc96.e5f8.6b60       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:52:01
+  60        d046.0c8c.0c64       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:41
+  60        d046.0c8c.2762       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:32
+  60        d046.0ca9.fc76       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:54:56
+  60        d067.e5f1.e19a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+  60        d094.667d.74bc       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+  60        d4a2.cda8.85ab       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:40:59
+  60        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:08:14
+  60        e05d.54f7.262d       DYNAMIC  GigabitEthernet 0/36           1970-5-6 17:12:31
+  60        e05d.54f7.2643       DYNAMIC  GigabitEthernet 0/45           1970-5-6 17:43:45
+  60        e05d.54f7.264f       DYNAMIC  GigabitEthernet 0/45           1970-5-6 17:44:29
+  60        e05d.54f7.265b       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:49:24
+  60        e05d.54f7.27b3       DYNAMIC  GigabitEthernet 0/33           1970-5-6 17:04:23
+  60        e05d.54f7.292d       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:19:16
+  60        e43a.6e74.5a69       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:09
+  60        e43a.6e79.3742       DYNAMIC  GigabitEthernet 0/45           1970-5-6 17:51:16
+  60        fc06.8c03.4539       DYNAMIC  GigabitEthernet 0/44           1970-5-6 2:05:07
+  60        fc06.8c04.fc68       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:42:48
+  70        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:36
+  80        2431.8499.aa33       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:30
+  80        38e7.c05f.10e0       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  80        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+  80        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:35
+  80        e4b3.188e.d433       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:48:35
+  90        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+  90        98f1.123b.68ba       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:30
+  90        c858.b360.a61c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:43:05
+  90        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:35
+  91        1c7d.2230.b53d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:34:53
+  91        2088.10bc.e208       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:26:25
+  91        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:39:28
+  91        509a.4c04.8d94       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:57
+  91        6c3c.8c91.f346       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:47
+  91        7486.e20b.668b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:36:38
+  91        7486.e20b.668c       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:45
+  91        7845.c400.41b7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:33
+  91        b07b.251e.a3c3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:58
+  91        cc96.e52d.cdcc       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:37
+  91        f48e.387a.378d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:46:33
+  99        105f.0297.bf48       DYNAMIC  GigabitEthernet 0/41           1970-5-6 16:04:16
+  99        105f.02a5.31b8       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:45:12
+  99        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+  99        58b4.bb71.2c38       DYNAMIC  GigabitEthernet 0/43           1970-5-6 17:35:01
+  99        58b4.bb88.341d       DYNAMIC  GigabitEthernet 0/42           1970-5-6 16:04:13
+  99        7042.d35a.baa7       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:32:22
+  99        7042.d39c.a089       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:33
+  99        7085.6c2e.4842       DYNAMIC  GigabitEthernet 0/46           1970-5-6 16:09:13
+  99        7085.6ce3.4b88       DYNAMIC  GigabitEthernet 0/43           1970-5-6 17:49:19
+  99        8005.8818.2ca1       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:38
+  99        8005.8818.2cab       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:35
+  99        8005.8818.2e9b       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:33
+  99        8005.8818.2ea1       DYNAMIC  GigabitEthernet 0/48           1970-5-6 16:02:47
+  99        984a.6bc5.49ae       DYNAMIC  GigabitEthernet 0/40           1970-5-6 2:46:03
+  99        9cce.88d3.ce52       DYNAMIC  GigabitEthernet 0/3            1970-5-6 16:09:09
+  99        9cce.88dc.d00c       DYNAMIC  GigabitEthernet 0/43           1970-5-6 11:09:32
+  99        c0a4.763d.e8fa       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:58
+  99        c0b8.e680.3236       DYNAMIC  GigabitEthernet 0/44           1970-5-6 16:04:16
+  99        c0b8.e681.4db7       DYNAMIC  GigabitEthernet 0/43           1970-5-6 17:08:50
+  99        c8cd.55b6.ad03       DYNAMIC  GigabitEthernet 0/37           1970-5-6 17:49:16
+  99        d431.27ff.956f       DYNAMIC  GigabitEthernet 0/36           1970-5-6 17:49:22
+  99        d431.27ff.9b13       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:22
+  99        e05d.54f7.262d       DYNAMIC  GigabitEthernet 0/36           1970-5-6 17:14:23
+  99        e05d.54f7.2643       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:23
+  99        e05d.54f7.264f       DYNAMIC  GigabitEthernet 0/45           1970-5-6 16:11:23
+  99        e05d.54f7.265b       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:49:55
+  99        e05d.54f7.2693       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:45:18
+  99        e05d.54f7.27b3       DYNAMIC  GigabitEthernet 0/33           1970-5-6 17:09:24
+  99        e05d.54f7.292d       DYNAMIC  GigabitEthernet 0/44           1970-5-6 17:00:59
+  99        e05d.54f7.2959       DYNAMIC  GigabitEthernet 0/37           1970-5-6 17:49:36
+ 118        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:29
+1001        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:49:08
+1008        000c.2980.ebb0       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:02
+1008        0015.5d02.6303       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:41:24
+1008        0015.5d02.6306       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:19
+1008        0015.5d02.630a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:49:57
+1008        0015.5d02.6310       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:33
+1008        0015.5d02.6311       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+1008        2047.478e.adf0       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:15
+1008        2088.10b8.108e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:47
+1008        2088.10b8.1094       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:50
+1008        2088.10b8.1095       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:49
+1008        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:33
+1008        9009.d03c.61e4       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:36
+1008        9009.d087.4cd5       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:36
+1008        9009.d087.4edf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:37
+1008        a036.9f48.abe3       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:27:38
+1008        b083.fede.5334       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:45
+1009        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:49:53
+1009        b07b.25c4.48d2       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:52
+1009        b07b.25d2.c2d8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:53
+1009        f679.e7ba.4743       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:49:34
+1011        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 8:03:56
+1015        00e0.4c97.0bb8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:32
+1015        408d.5ca2.e230       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:47:51
+1015        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:09
+1015        6cf2.d8b1.5f92       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:48:26
+1015        908d.6e5d.e936       DYNAMIC  GigabitEthernet 0/47           1970-5-6 14:06:57
+1015        f4ee.08db.cafe       DYNAMIC  GigabitEthernet 0/47           1970-5-6 14:11:28
+1015        fcaa.1462.a3e8       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:32
+1018        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 16:35:47
+1018        e454.e8a5.817e       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:03
+1021        1c7d.2231.02d6       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:51:20
+1029        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:28:28
+1030        0050.d618.be83       DYNAMIC  GigabitEthernet 0/37           1970-5-6 2:22:23
+1030        00be.4399.b4a6       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:27:06
+1030        00e0.4c68.090a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:46
+1030        00e0.4ca0.6894       DYNAMIC  GigabitEthernet 0/37           1970-5-6 2:22:38
+1030        00e0.4ca0.6896       DYNAMIC  GigabitEthernet 0/37           1970-5-6 2:22:40
+1030        00e0.4ca0.6897       DYNAMIC  GigabitEthernet 0/37           1970-5-6 2:22:37
+1030        00e0.4ca0.6926       DYNAMIC  GigabitEthernet 0/37           1970-5-6 2:22:20
+1030        341a.4d49.90bf       DYNAMIC  GigabitEthernet 0/37           1970-5-6 2:22:20
+1030        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+1030        e43a.6e7d.6243       DYNAMIC  GigabitEthernet 0/33           1970-5-6 14:42:25
+1030        e43a.6e7d.6253       DYNAMIC  GigabitEthernet 0/33           1970-5-6 14:35:59
+1030        e43a.6e7d.6255       DYNAMIC  GigabitEthernet 0/33           1970-5-6 14:42:31
+1030        e43a.6e7d.6259       DYNAMIC  GigabitEthernet 0/33           1970-5-6 14:35:49
+1030        e43a.6e7d.625c       DYNAMIC  GigabitEthernet 0/33           1970-5-6 14:35:58
+1031        00e0.4c26.0923       DYNAMIC  GigabitEthernet 0/42           1970-5-6 2:07:45
+1031        00e0.4c26.09c3       DYNAMIC  GigabitEthernet 0/43           1970-5-6 13:30:24
+1031        00e0.4c33.0191       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:05
+1031        00e0.4c36.008b       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:28
+1031        00e0.4c36.0441       DYNAMIC  GigabitEthernet 0/43           1970-5-6 17:30:04
+1031        00e0.4c97.0c7d       DYNAMIC  GigabitEthernet 0/41           1970-5-6 2:09:02
+1031        00e0.4ca0.6841       DYNAMIC  GigabitEthernet 0/37           1970-5-6 2:22:22
+1031        00e0.b466.79e7       DYNAMIC  GigabitEthernet 0/41           1970-5-6 2:09:02
+1031        00e0.b466.79eb       DYNAMIC  GigabitEthernet 0/41           1970-5-6 2:09:02
+1031        00e0.b466.79f1       DYNAMIC  GigabitEthernet 0/41           1970-5-6 2:09:02
+1031        00e0.b466.79f3       DYNAMIC  GigabitEthernet 0/41           1970-5-6 2:09:03
+1031        00e0.b466.79f8       DYNAMIC  GigabitEthernet 0/42           1970-5-6 2:07:45
+1031        00e0.b466.79ff       DYNAMIC  GigabitEthernet 0/41           1970-5-6 2:09:02
+1031        00e0.b466.7a05       DYNAMIC  GigabitEthernet 0/42           1970-5-6 2:07:47
+1031        00e0.b466.7a85       DYNAMIC  GigabitEthernet 0/42           1970-5-6 2:07:48
+1031        00e0.b466.7a8b       DYNAMIC  GigabitEthernet 0/42           1970-5-6 2:07:45
+1031        00e0.b466.7a9a       DYNAMIC  GigabitEthernet 0/42           1970-5-6 2:07:46
+1031        00e0.b466.7aa1       DYNAMIC  GigabitEthernet 0/42           1970-5-6 2:07:47
+1031        00e0.b467.aaba       DYNAMIC  GigabitEthernet 0/41           1970-5-6 2:09:01
+1031        00e0.b467.ab24       DYNAMIC  GigabitEthernet 0/42           1970-5-6 2:08:27
+1031        300e.d55d.01d6       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:26
+1031        3050.f104.08f5       DYNAMIC  GigabitEthernet 0/43           1970-5-6 8:34:18
+1031        3050.f104.cde2       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:01
+1031        3050.f104.ce02       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:26
+1031        3050.f104.ce38       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:01
+1031        3050.f104.ced2       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:28
+1031        341a.4c04.f7ed       DYNAMIC  GigabitEthernet 0/37           1970-5-6 2:22:24
+1031        341a.4d49.1b75       DYNAMIC  GigabitEthernet 0/37           1970-5-6 2:22:19
+1031        341a.4d49.8889       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:52
+1031        341a.4d49.88d7       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:55
+1031        341a.4d49.88e1       DYNAMIC  GigabitEthernet 0/37           1970-5-6 2:22:19
+1031        4445.6f18.36c8       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:54
+1031        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+1031        6c3c.8c8d.c666       DYNAMIC  GigabitEthernet 0/42           1970-5-6 2:07:47
+1031        6c3c.8c90.19ee       DYNAMIC  GigabitEthernet 0/41           1970-5-6 2:09:02
+1031        6c3c.8c91.cd9d       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:24:39
+1031        c400.ad37.2fd0       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:14
+1031        c400.ad44.cf2e       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:59
+1031        c4d6.d35c.31f7       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:57
+1031        c8a3.62cf.b3d8       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:26
+1031        cc82.7f8c.4d47       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:55
+1032        000b.ab45.2602       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:25
+1032        000b.ab86.e382       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:55
+1032        00e0.0016.3454       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:54
+1032        00e0.0016.50bc       DYNAMIC  GigabitEthernet 0/43           1970-5-6 17:42:52
+1032        00e0.0016.6397       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:55
+1032        00e0.0016.63a0       DYNAMIC  GigabitEthernet 0/43           1970-5-6 3:12:16
+1032        00e0.0016.6551       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:49:43
+1032        00e0.0016.9619       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:49:43
+1032        00e0.0016.961c       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:53
+1032        00e0.4c29.5b80       DYNAMIC  GigabitEthernet 0/3            1970-5-1 23:14:43
+1032        00e0.4c49.3c50       DYNAMIC  GigabitEthernet 0/3            1970-5-1 23:14:43
+1032        00e0.4ca1.9ae6       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:15:03
+1032        4445.6f11.3a29       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:45:57
+1032        4445.6f15.8cff       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:43:24
+1032        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+1032        68ed.a442.612a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:38:01
+1032        68ed.a45c.3a34       DYNAMIC  GigabitEthernet 0/47           1970-5-6 12:01:16
+1032        68ed.a616.7cbf       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:42:03
+1032        6c3c.8c4d.4425       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:12
+1032        6cb3.11a7.e203       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:54
+1032        6cb3.11a7.e79e       DYNAMIC  GigabitEthernet 0/3            1970-5-1 23:14:46
+1032        a036.9044.1bfa       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:56
+1032        e43a.6e47.9727       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:28:02
+1032        e8cf.8349.340d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 14:52:36
+1039        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+1039        9410.5ac9.9f71       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:53:22
+1039        a010.a2ba.1e5e       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:53:25
+1039        d420.00b9.5460       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:53:25
+1039        d420.00b9.5468       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:53:25
+1039        fc06.8c18.27d7       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:53:21
+1039        fc06.8c18.280a       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:53:34
+1039        fc06.8c18.280f       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:53:23
+1039        fc06.8c18.2814       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:54:15
+1039        fc06.8c18.281c       DYNAMIC  GigabitEthernet 0/46           1970-5-6 14:50:18
+1039        fc06.8c18.2829       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:53:21
+1039        fc06.8c18.2845       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:53:22
+1039        fc06.8c18.284c       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:53:34
+1039        fc06.8c18.28cd       DYNAMIC  GigabitEthernet 0/46           1970-5-6 1:53:39
+1042        8c32.238c.7868       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:50:21
+1042        8c59.3c12.8e06       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:49:02
+1042        8c59.3c12.8f53       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:46:38
+1042        8c59.3c12.9157       DYNAMIC  GigabitEthernet 0/47           1970-5-6 15:43:20
+1044        2c53.4a1c.74d1       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:54
+1044        2c53.4a1c.7660       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:54
+1044        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+1044        500a.5209.178c       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:29:53
+1044        6e01.043c.05ce       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:00
+1044        6e02.043c.0a8e       DYNAMIC  GigabitEthernet 0/43           1970-5-6 2:30:17
+1058        3404.9e66.70b1       DYNAMIC  GigabitEthernet 0/5            1970-5-6 9:22:41
+1058        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:28
+1059        00e0.fc09.bcf9       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:31
+1059        3868.ddb8.9edc       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:09
+1059        3868.ddb8.9f00       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:26
+1059        3868.ddb8.9f04       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:25:09
+1059        3cc7.86b5.8a4a       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:30
+1059        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/47           1970-5-6 7:03:36
+1059        7ef4.6749.29df       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:27
+1059        ce0a.2109.024d       DYNAMIC  GigabitEthernet 0/47           1970-5-6 17:48:01
+1059        d0f4.05f2.a002       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:42
+1059        f64f.92b8.a141       DYNAMIC  GigabitEthernet 0/47           1970-5-6 2:24:32
+099142_S2906-48GT4MS-L#
+
+
+099057-CPZY-01-99.57#show interface gigabitEthernet 0/10
+Index(dec):10 (hex):a
+GigabitEthernet 0/10 is UP  , line protocol is UP
+  Hardware is Broadcom GigabitEthernet, address is d431.27ff.9b12 (bia d431.27ff.9b12)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Keepalive interval is 10 sec , set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 1970-01-01 00:01:09
+    Time duration since last link state change: 0 days,  1 hours, 42 minutes, 15 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Bridge attributes:
+    Port-type: trunk
+    Native vlan: 1
+    Allowed vlan lists: 1-4094
+    Active vlan lists: 1-4094
+  Rxload is 44/255, Txload is 1/255
+  Input peak rate: 309216158 bits/sec, at 1970-01-01 01:01:23
+  Output peak rate: 386353839 bits/sec, at 1970-01-01 01:42:52
+   10 seconds input rate 173217070 bits/sec, 305374 packets/sec
+   10 seconds output rate 1005040 bits/sec, 656 packets/sec
+    70336781 packets input, 7277332515 bytes, 0 no buffer, 0 dropped
+    Received 59652946 broadcasts, 0 runts, 0 giants
+    0 input errors, 0 CRC, 0 frame, 0 overrun, 0 abort
+    1514644 packets output, 821887884 bytes, 0 underruns , 0 dropped
+    0 output errors, 0 collisions, 0 interface resets
+099057-CPZY-01-99.57#show mac-address-table
+Vlan        MAC Address          Type     Interface                      Time
+----------  -------------------- -------- ------------------------------ --------------------
+   1        105f.029e.55b8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   1        105f.02a5.31bf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   1        105f.02b0.6450       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        105f.02b0.6451       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        4c49.68fc.4963       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+   1        58b4.bb89.e580       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        58b4.bb89.e581       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+   1        7042.d35a.baa6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:55:10
+   1        7042.d35a.baa7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:14
+   1        8005.88db.7e4b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+   1        984a.6bc5.4993       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        984a.6bc5.49ad       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+   1        984a.6bc5.49bd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+   1        984a.6bc5.49c7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        984a.6bc5.4a8b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+   1        984a.6bc5.4aaf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        9c2b.a678.9ade       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+   1        9c2b.a67c.d9bc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   1        9c2b.a67c.ea3c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        9c2b.a6a1.1b04       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        9cce.88dc.8e2f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        c470.abc7.3ebe       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:22
+   1        c8cd.5523.a4ce       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        c8cd.55b6.acd4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+   1        c8cd.55b6.aff4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   1        d431.275a.f83e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   1        d431.27ff.9558       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        d431.27ff.956e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+   1        d431.27ff.95ee       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        d431.27ff.9aae       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+   1        e05d.54f7.0ae7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+   1        e05d.54f7.262c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   1        e05d.54f7.262d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   1        e05d.54f7.2636       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   1        e05d.54f7.2637       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+   1        e05d.54f7.2642       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:15
+   1        e05d.54f7.2643       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:12
+   1        e05d.54f7.2644       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        e05d.54f7.2645       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+   1        e05d.54f7.264e       DYNAMIC  GigabitEthernet 0/9            1970-1-1 0:01:09
+   1        e05d.54f7.264f       DYNAMIC  GigabitEthernet 0/9            1970-1-1 0:01:17
+   1        e05d.54f7.265a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        e05d.54f7.265b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:18
+   1        e05d.54f7.2672       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+   1        e05d.54f7.2673       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:17
+   1        e05d.54f7.267c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   1        e05d.54f7.267d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   1        e05d.54f7.268e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   1        e05d.54f7.268f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:20
+   1        e05d.54f7.2692       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   1        e05d.54f7.2698       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   1        e05d.54f7.2699       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:17
+   1        e05d.54f7.27b2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   1        e05d.54f7.27b3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   1        e05d.54f7.27f8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   1        e05d.54f7.27f9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+   1        e05d.54f7.292c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   1        e05d.54f7.292d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:20
+   1        e05d.54f7.2958       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        e05d.54f7.be84       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   1        e05d.54f7.be85       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+   1        ecb9.706f.3ff5       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+   2        000e.c64a.6ea9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+   2        0022.463b.8936       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:30
+   2        009e.1e0e.dec4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   2        00e0.4c4a.5510       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:40
+   2        04bf.1b94.acd8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:30
+   2        2088.108b.e764       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:31:07
+   2        2432.ae69.3405       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   2        3404.9e5f.a977       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:26:33
+   2        3404.9e5f.ad13       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:29:37
+   2        3404.9e5f.b2ad       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:29:24
+   2        3404.9e5f.b43f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:29:33
+   2        3404.9e5f.b95b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:53
+   2        3404.9e5f.c3ba       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:29:34
+   2        484d.7e9e.ef05       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   2        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   2        4cd7.179a.be0e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:31
+   2        509a.4c63.f73a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:57:14
+   2        5405.db7c.aa5a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:36
+   2        6c3c.8c1a.949b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   2        6c3c.8c1a.94f3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:34:46
+   2        6c3c.8c4b.6419       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   2        7042.d35a.baa6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   2        70b5.e85f.12a4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:28:52
+   2        70b5.e86e.f933       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:16
+   2        8494.590d.04b8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:14
+   2        8cec.4b87.1034       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:44
+   2        8cec.4bcc.5b1b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:09
+   2        908d.6e8a.424b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:32:05
+   2        9cc7.d15b.2ccb       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:22
+   2        b07b.252b.ad57       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:44
+   2        b083.fe6f.d6e8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:16
+   2        b4a8.98e2.8a41       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:15
+   2        bc5e.3323.f459       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:21
+   2        c025.a59a.1a70       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:42:08
+   2        d046.0c86.2baa       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:49
+   2        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:18
+   2        fc4c.ea2b.3291       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+   3        04ee.cd2d.433b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:43
+   3        04ee.cd2d.49bf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:48
+   3        04ee.cd33.824f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:00
+   3        04ee.cd3f.a97b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:04
+   3        08cc.8107.c75c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:16
+   3        08cc.8118.613c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:47
+   3        08cc.8136.d10d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:09
+   3        08cc.81ed.e1cb       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:53
+   3        08cc.81ed.e1d7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:31
+   3        08cc.81ed.e1dc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:01
+   3        08cc.81ed.e1de       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:29
+   3        08cc.81ed.e1e1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:31
+   3        08cc.81ed.e1ec       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:52
+   3        08cc.81ed.e66e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:17
+   3        08cc.81ed.e6a4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:45
+   3        08cc.81ed.e716       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:59
+   3        08cc.81ed.e7a6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:52
+   3        08cc.81ed.e7be       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:52
+   3        08cc.81ed.e7cc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:32
+   3        08cc.81ed.e7df       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:24:13
+   3        08cc.81ed.e7f9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:03
+   3        08cc.81ed.e802       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:06:03
+   3        08cc.81ed.e805       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:27
+   3        08cc.81ed.e806       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:32
+   3        08cc.81ed.e809       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:04
+   3        08cc.81ed.e80a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:28
+   3        08cc.81ed.e80b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:58
+   3        08cc.81ed.e80c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:21
+   3        08cc.81ed.e812       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:04
+   3        08cc.81ed.e815       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:06:05
+   3        08cc.81ed.e818       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:20
+   3        08cc.81ed.e819       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:27
+   3        08cc.81ed.e81e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:57
+   3        08cc.81ed.e824       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:18
+   3        0c75.d294.46e9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:20
+   3        0c75.d294.4707       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:33
+   3        0c75.d294.4708       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:43
+   3        0c75.d294.4711       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:26
+   3        0c75.d294.4712       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:43
+   3        0c75.d294.4713       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:56
+   3        0c75.d294.4716       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:50
+   3        0c75.d294.4732       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:11
+   3        2ca5.9c69.da35       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:35
+   3        2ca5.9c69.da38       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:25
+   3        2ca5.9c69.da44       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:25
+   3        2ca5.9c69.da45       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:18
+   3        2ca5.9c69.da7f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:11
+   3        2ca5.9c69.da8b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:26
+   3        2ca5.9c69.da90       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:15
+   3        2ca5.9c69.da92       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:07
+   3        2ca5.9c69.da99       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:20
+   3        40ac.bf46.079e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:30
+   3        40ac.bf46.07ff       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:39
+   3        40ac.bfa4.eb35       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:33
+   3        40ac.bfa4.eb37       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:21
+   3        40ac.bfa4.eb3d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:49
+   3        40ac.bfa4.eb43       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:49
+   3        40ac.bfa4.eb44       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:43
+   3        40ac.bfa4.eb5b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:07
+   3        40ac.bfa4.eb72       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:37
+   3        40ac.bfa4.eb73       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:36
+   3        40ac.bfa4.eb76       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:59
+   3        40ac.bfa4.eb7d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:44
+   3        40ac.bfa4.eb90       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:04
+   3        40ac.bfa4.eb91       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:56
+   3        40ac.bfa4.eb9c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:37
+   3        40ac.bfa4.eb9e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:10
+   3        40ac.bfa4.eba2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:31
+   3        40ac.bfa4.eba3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:03
+   3        40ac.bfa4.eba4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:30
+   3        40ac.bfa4.ebb3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:26
+   3        40ac.bfb4.9fb2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:19
+   3        40ac.bfb4.a007       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:05
+   3        40ac.bfb4.a0a0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:52
+   3        40ac.bfb4.a0ad       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+   3        40ac.bfb4.a0b3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   3        40ac.bfb4.a0cd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:25
+   3        40ac.bfb4.a0cf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:10
+   3        40ac.bfb4.a0e1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:21
+   3        40ac.bfb4.a0e2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   3        40ac.bfb4.a135       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:44
+   3        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:43
+   3        743f.c297.e192       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:42:08
+   3        743f.c297.e1a7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:43
+   3        743f.c297.e29f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:22
+   3        807c.6200.2053       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:11
+   3        807c.625c.0db7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:24
+   3        807c.625c.0db8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:32
+   3        807c.625c.0db9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:03
+   3        807c.625c.0dbb       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:33
+   3        807c.625c.0dbd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:30
+   3        807c.625c.0dbe       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:30
+   3        807c.625c.0dbf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:43
+   3        807c.625c.0dc0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   3        88de.39c4.2736       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:23
+   3        88de.39c6.5d6d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:19
+   3        88de.39c6.5edb       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:47
+   3        88de.39c6.5ee9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:07
+   3        88de.39c6.5ef1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:41
+   3        88de.39d6.a143       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:22
+   3        88de.39f3.4889       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:00
+   3        88de.39f6.ca62       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:08
+   3        88de.39fa.a07e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:04
+   3        bc9b.5e73.ce1c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:31
+   3        bc9b.5e73.ce41       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:48
+   3        bc9b.5e73.ce42       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:07
+   3        cc13.f314.8bb6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:51
+   3        cc13.f326.6c18       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:21
+   3        cc13.f331.55f7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:55
+   3        dc07.f84f.5a37       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+   3        dc07.f8a7.5551       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:50
+   3        dc07.f8b9.1113       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:30
+   3        ecc8.9cba.dcc4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:00
+   3        fc9f.fd5e.fd4b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:31
+   3        fc9f.fd5e.fd55       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:39
+   3        fc9f.fd5e.fd57       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:09
+   3        fc9f.fd5e.fd5b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:51
+   3        fc9f.fd5e.fd5e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:40
+   3        fc9f.fd5e.fd5f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:37
+   3        fc9f.fd5e.fde2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:16
+   3        fc9f.fd9d.78d6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:05:41
+   3        fc9f.fd9d.78d7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:30
+   3        fc9f.fd9d.78e2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:25
+   4        0024.d643.1c40       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:23
+   4        0026.c686.5e9b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:57
+   4        0895.2a0d.5f2c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:16
+   4        0e28.ca68.8854       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+   4        1275.bddd.0298       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:27
+   4        1cba.b871.6f25       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:12:16
+   4        220e.f151.a92e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:32:53
+   4        2c98.1175.40cd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:11:10
+   4        30f6.efd2.f0f0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:31
+   4        3e4b.fa36.6527       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:31:31
+   4        40ac.bf2b.ea35       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   4        40ac.bf2c.39ef       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   4        40ac.bf2c.39f7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+   4        4209.fbc4.196e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:37:31
+   4        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   4        4c82.a949.8be3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:16
+   4        52ab.2f8e.9c77       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:33
+   4        62bf.2f2f.32b7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:01:53
+   4        6616.31a1.10aa       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:02:58
+   4        66a3.e3ea.5e2d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:37
+   4        66a3.e3ea.5e2f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   4        66a3.e3eb.9911       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   4        6aca.43b0.f90e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:17:12
+   4        6ed9.f902.815a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:18:13
+   4        8a2b.6d97.1eed       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:22:31
+   4        9228.7d4d.a3ca       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:18
+   4        9243.412b.d0bd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:31
+   4        9291.798f.01d1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:11:33
+   4        9eaf.aeb2.dec0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:12:08
+   4        ac1c.2663.e134       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   4        ac1c.2663.ed96       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   4        b0c0.90ad.21bb       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:36
+   4        b6b6.0cc1.37aa       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:20:02
+   4        b8f7.75de.9e0f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:42:01
+   4        ca11.5ab6.6f69       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:22
+   4        d221.026f.88c5       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:17:39
+   4        d236.b4e7.840a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:07:01
+   4        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:19
+   4        e288.23a8.0b56       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:01
+   4        f253.c4f3.ba47       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:52:54
+   4        f624.6c3e.b04c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   4        fece.21c5.86dd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+   5        4c49.68ec.be56       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   5        4c49.68ec.d069       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+   5        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+   5        5869.6ce9.17ee       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:17
+   5        8005.8813.eade       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:56
+   5        8005.8861.545a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:25:33
+   5        8005.8861.5478       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:46
+   5        8005.8861.54c8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:35
+   5        8005.886a.bb21       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:34:59
+   5        88de.39b3.04ad       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:08
+   5        984a.6bac.3062       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+   5        984a.6bac.312d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   5        9c2b.a6d5.fc5b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+   5        9c2b.a6d5.fce0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   5        c470.abb7.4e98       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:42:30
+   5        c470.abb7.4f04       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:42:51
+   5        c470.abb7.4fb2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:18
+   5        e05d.5489.46f8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   5        e05d.5489.475a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+   5        e05d.5489.520b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+   5        e05d.5489.5315       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   5        e05d.5489.53e7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   5        e05d.5489.550d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+   5        e05d.5489.55f4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+   5        ecb9.70e6.dec0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  10        0028.f8ea.5501       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:53
+  10        00e9.3a19.5d9c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  10        0468.743f.3621       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:10
+  10        060d.3994.3e96       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:15:12
+  10        0ca6.4c60.c492       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  10        0ca6.4c60.fe78       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:21
+  10        0ca6.4c71.529c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  10        122f.7548.ca70       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:20:02
+  10        1255.5b8c.18fe       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:48
+  10        125a.0ce4.be97       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:58:06
+  10        223b.8f5d.47f5       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:07:04
+  10        2247.4cba.3f0e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:31:11
+  10        245a.5fe4.924a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:26
+  10        3005.0513.3a6c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:50
+  10        303a.641e.d6fb       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:57
+  10        38b1.db76.4981       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:44
+  10        3c55.7689.b975       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:08
+  10        42e6.57d1.25d2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:26:50
+  10        46c0.c569.86bf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:02:44
+  10        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+  10        4cd5.772b.b405       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:21:39
+  10        4ceb.4255.7d87       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:44
+  10        502b.7310.08dc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:16
+  10        505b.c2f7.04e9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:42:29
+  10        5264.fb7e.051e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:43
+  10        5cff.ff24.f475       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:21
+  10        62e1.8296.3f0d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:29:26
+  10        6c1f.f78b.36e8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:46:45
+  10        6c1f.f7a4.b247       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:42
+  10        7834.fd13.54b3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:48:09
+  10        7c71.7614.1486       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  10        7c71.7615.3d97       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  10        7c71.7641.4947       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:47
+  10        80a5.89c4.4b73       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:35
+  10        92ee.f7c2.2f3e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:28
+  10        9698.3245.f713       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:33
+  10        96ad.9db5.23a0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:14:01
+  10        98f1.123b.981b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  10        a088.692c.c07c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:01
+  10        a20d.8a19.8773       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:22:29
+  10        ac1c.2663.e156       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  10        b278.6a66.d99d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:23
+  10        b2bd.1b7d.ce6f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:56:52
+  10        c02e.df5e.c5c9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  10        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:20
+  10        f042.1c9c.6fd0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:55
+  10        f0a6.54e6.4125       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:12:29
+  10        f816.5468.3aa8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:16:30
+  10        fe58.8724.0979       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:26:06
+  11        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:03:59
+  20        0015.0065.995d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:15:34
+  20        0016.ea57.eebc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:46
+  20        0024.2ba9.9ddc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:36
+  20        0025.d3ec.1d4d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:23
+  20        0026.c686.2f44       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+  20        0072.ee6e.23d7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:07:35
+  20        04d3.b031.32b0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:02
+  20        067c.29d1.39d6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:22:36
+  20        0ca6.4c2f.0f8c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  20        0ca6.4c2f.54ee       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+  20        0ca6.4c60.d1a7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  20        0cee.e6b5.7475       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:39
+  20        0e27.42a4.b940       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:20
+  20        0e6e.9cdc.1543       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:01
+  20        1abf.270d.5eaa       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:17:30
+  20        1ee0.320e.528f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:21
+  20        204e.f692.6e6f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:55:25
+  20        24ae.ccb8.1623       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:07:37
+  20        261a.31f1.07b4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  20        2699.db3c.9df4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:41:52
+  20        286b.35fa.8bf1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:18
+  20        287b.1146.a1dd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:53
+  20        28c5.c81a.4226       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+  20        2a00.19e0.00b2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:12:39
+  20        2ecd.36cb.0375       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:54:23
+  20        32c8.fc69.81c0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:11
+  20        3404.9e5f.a976       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:24:31
+  20        34b9.8dfc.a666       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:44:48
+  20        3612.4f79.a8ab       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:31:38
+  20        3a9a.5098.0ad9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:49:28
+  20        3c0a.f33d.088f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  20        3cc5.dd4b.a08a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:26:09
+  20        3cc5.dd4b.a0ae       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:18
+  20        409c.a72c.8d74       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:04
+  20        409c.a72c.90fe       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:44
+  20        40a5.ef5b.017a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:23:40
+  20        4209.fbc4.196e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:49:10
+  20        44fa.6600.8337       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:26
+  20        44fb.7677.8f9f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:23:30
+  20        4851.b702.7187       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:23
+  20        48e7.dae6.d67c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:24:31
+  20        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+  20        4cf5.dccb.93c2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+  20        4cf5.dcef.93be       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:18
+  20        500f.f57c.1ff4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:26:33
+  20        5028.4a28.77bf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+  20        52ef.8ac4.e3e8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+  20        54d6.0d36.804c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:18
+  20        54d6.0d36.82c4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  20        54d6.0d36.89b7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:17
+  20        54d6.0d36.9d8c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:16
+  20        54d6.0d37.c2bb       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  20        5841.20a0.d9b2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:43
+  20        5841.20a1.514c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:20
+  20        60a3.e3dd.3edd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:20
+  20        60f2.6202.34bf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:22:58
+  20        6260.f8ac.c327       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:23:28
+  20        62d5.32a8.f0be       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:21:08
+  20        6aca.cd66.f070       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:30
+  20        6c1f.f78b.37a7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:45
+  20        6c1f.f78b.386b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:47
+  20        6e0c.ce24.cec8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:54:28
+  20        6e70.529c.e825       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:47:18
+  20        70a6.bd61.ec86       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:31
+  20        72d3.6e7f.9d31       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:27:52
+  20        7439.8972.889a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:21
+  20        7470.fdf2.661f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:11
+  20        7a78.dfd4.1dd5       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:26:31
+  20        7c5c.f8e3.dd4d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:33
+  20        7c5c.f8ee.a93a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:22
+  20        7c71.7610.aa5b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:16
+  20        7c71.7615.3f26       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  20        7c71.7615.3f3d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:32
+  20        7e84.c967.6f39       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:18:09
+  20        7ec1.2a14.2603       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:02:45
+  20        7ef2.dd89.b2ca       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:44
+  20        802a.f673.0baa       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:24
+  20        8086.f290.b68b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:34
+  20        9291.798f.01d1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+  20        92a0.72d3.b911       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:06:53
+  20        963d.2573.44a9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:53
+  20        98f1.123b.6210       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  20        9c47.82ed.61d2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:30:23
+  20        9cb6.d0f7.a1cf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:05
+  20        9eb8.82c2.1b8f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:37
+  20        a0a8.cdc2.fa88       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:26
+  20        a8a0.9262.7107       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:16
+  20        aaa2.49cd.3a22       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:09
+  20        ac1c.2663.b924       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+  20        b224.61ab.58c6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:43:23
+  20        b256.57be.3bc3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:55:19
+  20        b2d0.9571.9ba6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:01:52
+  20        b8f7.75d8.2fcf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  20        b8f7.75d8.3902       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:53
+  20        c02e.df5f.d193       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  20        c6f0.6911.d9b8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:39
+  20        c8a3.e822.79dd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:39
+  20        cc03.fae5.28bd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:22
+  20        cc15.31c9.9c9e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:18:49
+  20        d039.57a0.1a25       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:34:18
+  20        d0a4.6ffb.68a6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  20        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:19
+  20        d8b3.2f96.d595       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:28
+  20        d8fc.93bb.8893       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:27:20
+  20        d8fc.93e6.8a43       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:26:55
+  20        de65.ec6e.8fb5       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:03
+  20        e08c.fe03.e844       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:02
+  20        e08c.fe03.e988       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:28
+  20        e08c.fe06.1944       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:57
+  20        e0e2.585b.95c8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:48
+  20        e25a.6ee1.acf5       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:22
+  20        e441.d4fe.02a3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:23
+  20        e65a.62fc.7cdf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:01:25
+  20        e865.3822.7e55       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:05
+  20        e8bf.b8e3.8771       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:41
+  20        ec56.23fe.3c8c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:42
+  20        ec8e.7715.ce21       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:35
+  20        ec9c.3229.69da       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:16
+  20        f0a6.54ad.607d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:29:06
+  20        f0a6.54e6.3b8f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:34:26
+  20        f228.5bd3.c9d2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:37:05
+  20        f27d.35ed.6e96       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:51
+  20        f2ff.e07e.894a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:27:28
+  20        f664.fee2.31bc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:33
+  20        f816.54b0.761a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:32:01
+  20        fae2.c668.bdfe       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:30:38
+  20        faeb.2c7b.cea4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:39
+  20        fea7.6bc7.6211       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:29:51
+  30        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:35
+  60        0000.c01f.3bf6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:18
+  60        000c.2905.82fd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:33:27
+  60        000c.293a.7771       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:43
+  60        000e.c630.00b5       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:24:32
+  60        000e.c630.00d1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:31
+  60        000e.c64a.6f6c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:23
+  60        000e.c64a.d48f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  60        000e.c64a.d4a9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:24
+  60        000e.c64a.d509       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:42:50
+  60        0013.2112.1ed3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:34:01
+  60        0013.2112.1ee4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:24
+  60        0019.d1c0.6e8e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:25
+  60        0030.180b.0df3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:18
+  60        0030.180b.1d9a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:11:49
+  60        0030.181a.00ae       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+  60        0030.1859.2240       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:24
+  60        0090.30f0.0dc8       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:12
+  60        00e0.0afd.9246       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:25:09
+  60        00e0.238f.6690       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+  60        00e0.2390.b07c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  60        00e0.2394.905f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+  60        00e0.4c43.953c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:11:44
+  60        00e0.4c44.a81d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:26
+  60        00e0.4c52.4528       DYNAMIC  GigabitEthernet 0/9            1970-1-1 0:01:11
+  60        00e0.4c54.ef65       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:14
+  60        00e0.4c5a.b5ad       DYNAMIC  GigabitEthernet 0/9            1970-1-1 0:01:12
+  60        00e0.4c5a.b620       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:24
+  60        00e0.4c66.1ab0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:05
+  60        00e0.4c92.0b6d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:54
+  60        00e0.4ca1.8760       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:32:02
+  60        00e0.4ca1.9ae1       DYNAMIC  GigabitEthernet 0/3            1970-1-1 0:01:14
+  60        00e0.4ca1.9bca       DYNAMIC  GigabitEthernet 0/9            1970-1-1 0:01:11
+  60        00e0.4ca1.9bd5       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  60        00e0.4ca1.9bda       DYNAMIC  GigabitEthernet 0/1            1970-1-1 0:01:13
+  60        00e0.4ca1.f32c       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:10
+  60        00e0.4cf1.cf95       DYNAMIC  GigabitEthernet 0/9            1970-1-1 0:01:13
+  60        00e0.b466.7a79       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:45
+  60        00e0.b466.7a90       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  60        00e0.b466.7a9d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:34:02
+  60        00e0.b466.7aa2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:46
+  60        00e2.6913.4649       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:11
+  60        00e2.6915.f383       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:12
+  60        00e2.6917.19ec       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:11:09
+  60        00e2.6917.1aa3       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:13
+  60        00e2.6917.1b94       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:16
+  60        00e2.692b.99cd       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:44
+  60        00f1.f31e.b3c4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+  60        042b.5808.b978       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:34:02
+  60        042b.5889.ab77       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  60        042b.5889.cbb7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:24
+  60        04bf.1b99.de3a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:23:14
+  60        2088.10b9.4330       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:51
+  60        2088.10bc.e20f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:29
+  60        2426.4235.68ac       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:42:49
+  60        2426.42f7.562e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:22:54
+  60        2c53.4a1a.c7f3       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:18:34
+  60        2c53.4a1c.746f       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:12
+  60        2c53.4a1c.74d4       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:12
+  60        2c53.4a1c.8acf       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:01:15
+  60        3404.9e6b.ddfc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:06
+  60        3417.ebef.ec07       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:06
+  60        341a.4c02.89df       DYNAMIC  GigabitEthernet 0/9            1970-1-1 0:01:11
+  60        341a.4c03.f90f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:34:03
+  60        341a.4c04.f7e5       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:34:02
+  60        341a.4c04.f7e8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:50
+  60        341a.4d49.8e59       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:42
+  60        34f6.2d1c.84d7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:14
+  60        4445.6f08.e440       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  60        4445.6f15.8d42       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:34:01
+  60        4445.6f18.3702       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:08
+  60        4802.2ad1.25fc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+  60        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:09
+  60        4cd7.177e.c260       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:31
+  60        60be.b400.d1f7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:19
+  60        6c3c.8c1a.9392       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:48
+  60        6c3c.8c77.24e6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:07
+  60        6c3c.8c77.25d6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  60        6c3c.8c91.f345       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:37
+  60        84ba.3b13.babb       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:35:41
+  60        9009.d03c.61e1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:31:14
+  60        908d.6ebf.be9c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:15
+  60        908d.6ebf.be9d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  60        90b1.1c14.c40b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+  60        988b.0a91.2a04       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  60        b885.84bf.7499       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:35
+  60        cc82.7fcd.3370       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:16:05
+  60        cc96.e5f8.6b60       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:51
+  60        d046.0c8c.0c64       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:33
+  60        d046.0ca9.fc76       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:44:47
+  60        d067.e5f1.e19a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:17
+  60        d094.667d.74bc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+  60        d4a2.cda8.85ab       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:37
+  60        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:20
+  60        e05d.54f7.2643       DYNAMIC  GigabitEthernet 0/8            1970-1-1 1:43:35
+  60        e05d.54f7.264f       DYNAMIC  GigabitEthernet 0/9            1970-1-1 1:34:16
+  60        e43a.6e74.5a69       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:23
+  60        e43a.6e79.3742       DYNAMIC  GigabitEthernet 0/9            1970-1-1 1:41:05
+  60        fc06.8c04.fc68       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:49
+  70        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:23
+  80        2431.8499.aa33       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:43
+  80        38e7.c05f.10e0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:09
+  80        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+  80        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:17
+  80        e4b3.188e.d433       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:25
+  90        4209.fbc4.196e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:36:44
+  90        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+  90        98f1.123b.68ba       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:19
+  90        c858.b360.a61c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:16
+  90        d833.2af9.f439       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:18
+  91        1c7d.2230.b53d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:31:24
+  91        2088.10bc.e208       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:51
+  91        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:16
+  91        509a.4c04.8d94       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:18
+  91        6c3c.8c91.f346       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:37
+  91        7486.e20b.668b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:26:26
+  91        7486.e20b.668c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:32
+  91        7845.c400.41b7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+  91        b07b.251e.a3c3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+  91        cc96.e52d.cdcc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:23
+  91        f48e.387a.378d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:24
+  99        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+  99        7042.d35a.baa7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:55:12
+  99        7042.d39c.a089       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+  99        8005.8818.2ca1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:24
+  99        8005.8818.2cab       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:21
+  99        8005.8818.2e9b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+  99        c0a4.763d.e8fa       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:49
+  99        e05d.54f7.2643       DYNAMIC  GigabitEthernet 0/8            1970-1-1 0:29:04
+  99        e05d.54f7.264f       DYNAMIC  GigabitEthernet 0/9            1970-1-1 0:28:43
+ 118        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+1001        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:58
+1008        000c.298e.60cd       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:42:41
+1008        0015.5d02.6303       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:31:15
+1008        0015.5d02.6306       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:09
+1008        0015.5d02.630a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:46
+1008        0015.5d02.6310       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:22
+1008        0015.5d02.6311       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+1008        2047.478e.adf0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:05
+1008        2088.10b8.108e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:42
+1008        2088.10b8.1094       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:39
+1008        2088.10b8.1095       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:38
+1008        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:25
+1008        9009.d03c.61e4       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:42
+1008        9009.d087.4cd5       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:52
+1008        9009.d087.4edf       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:04:53
+1008        a036.9f48.abe3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:58
+1008        b083.fede.5334       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:32
+1009        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:30
+1009        b07b.25c4.48d2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:53
+1009        b07b.25d2.c2d8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:23
+1009        f679.e7ba.4743       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:23
+1011        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+1015        00e0.4c97.0bb8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:22
+1015        408d.5ca2.e230       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:38
+1015        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:34:15
+1015        6cf2.d8b1.5f92       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:16
+1015        908d.6e5d.e936       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:35
+1015        f4ee.08db.cafe       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:18
+1015        fcaa.1462.a3e8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:21
+1018        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:57
+1018        e454.e8a5.817e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:28:54
+1021        1c7d.2231.02d6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:10
+1029        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:03:39
+1030        0050.d618.be83       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+1030        00be.4399.b4a6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:16:56
+1030        00e0.4c68.090a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:32
+1030        00e0.4ca0.6894       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:16:31
+1030        00e0.4ca0.6896       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:52
+1030        00e0.4ca0.6897       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:35
+1030        00e0.4ca0.6926       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:39
+1030        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+1030        e43a.6e7d.6259       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:45
+1031        00e0.4c26.0923       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+1031        00e0.4c26.09c3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:36
+1031        00e0.4c33.0191       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:37
+1031        00e0.4c36.008b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:36
+1031        00e0.4c36.0441       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:37
+1031        00e0.4c97.0c7d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+1031        00e0.4ca0.6841       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:26:57
+1031        00e0.b466.79e7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:38
+1031        00e0.b466.79eb       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:20
+1031        00e0.b466.79f1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:58
+1031        00e0.b466.79f3       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:31:24
+1031        00e0.b466.79f8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+1031        00e0.b466.79ff       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:59
+1031        00e0.b466.7a05       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:15
+1031        00e0.b466.7a85       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:08
+1031        00e0.b466.7a8b       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:10
+1031        00e0.b466.7a9a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:41
+1031        00e0.b466.7aa1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:14
+1031        00e0.b467.aaba       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:31:22
+1031        00e0.b467.ab24       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:27
+1031        300e.d55d.01d6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:37
+1031        3050.f104.08f5       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:21
+1031        3050.f104.cde2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:36
+1031        3050.f104.ce02       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:37
+1031        3050.f104.ce38       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+1031        3050.f104.ced2       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:07
+1031        341a.4c04.f7ed       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:48
+1031        341a.4d49.8889       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:38
+1031        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+1031        6c3c.8c8d.c666       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:55
+1031        6c3c.8c90.19ee       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:38
+1031        6c3c.8c91.cd9d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:48
+1031        c400.ad44.cf2e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+1031        c4d6.d35c.31f7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:32:34
+1031        c8a3.62cf.b3d8       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:37
+1031        cc82.7f8c.4d47       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+1032        000b.ab86.e382       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:24:14
+1032        00e0.0016.3454       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:10
+1032        00e0.0016.6397       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+1032        00e0.0016.63a0       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+1032        00e0.0016.6551       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+1032        00e0.0016.9619       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+1032        00e0.0016.961c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:09
+1032        00e0.4c29.5b80       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:17
+1032        00e0.4c49.3c50       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+1032        00e0.4ca1.9ae6       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:22:00
+1032        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:25
+1032        68ed.a442.612a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:01
+1032        68ed.a45c.3a34       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:23
+1032        6cb3.11a7.e203       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+1032        6cb3.11a7.e79e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+1032        e43a.6e47.9727       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:16
+1032        e8cf.8349.340d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:27
+1039        9410.5ac9.9f71       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:41:25
+1039        a010.a2ba.1e5e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:28:04
+1039        d420.00b9.5468       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:42:55
+1039        fc06.8c18.27d7       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:23:26
+1039        fc06.8c18.280f       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:11
+1039        fc06.8c18.284c       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:21:53
+1042        8c32.238c.7868       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:40:11
+1042        8c59.3c12.8e06       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:38:52
+1042        8c59.3c12.8f53       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:36:25
+1042        8c59.3c12.9157       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:23:38
+1044        2c53.4a1c.74d1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:14
+1044        2c53.4a1c.7660       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+1044        6e01.043c.05ce       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:42:25
+1044        6e02.043c.0a8e       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:39:33
+1058        3404.9e66.70b1       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:43:22
+1059        00e0.fc09.bcf9       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:02:09
+1059        3868.ddb8.9edc       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:48
+1059        3868.ddb8.9f00       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+1059        3868.ddb8.9f04       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:48
+1059        3cc7.86b5.8a4a       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:13
+1059        4c49.68fc.4964       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:21
+1059        7ef4.6749.29df       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:22
+1059        ce0a.2109.024d       DYNAMIC  GigabitEthernet 0/10           1970-1-1 1:37:51
+1059        d0f4.05f2.a002       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:19
+1059        f64f.92b8.a141       DYNAMIC  GigabitEthernet 0/10           1970-1-1 0:01:12
+099057-CPZY-01-99.57#  show logging
+Syslog logging: enabled
+  Console logging: level debugging, 33 messages logged
+  Monitor logging: level debugging, 0 messages logged
+  Buffer logging: level debugging, 33 messages logged
+  Standard format:false
+  Timestamp debug messages: datetime
+  Timestamp log messages: datetime
+  Sequence-number log messages: disable
+  Sysname log messages: disable
+  Count log messages: disable
+  Trap logging: level informational, 33 message lines logged,0 fail
+Log Buffer (Total 131072 Bytes): have written 3528,
+*Jan  1 00:00:23: %LOCAL_DP-5-LC_PROB: Board information in this chassis has been collected.
+*Jan  1 00:00:23: %SWITCH-6-INSTALL: Install chassis S2906-10GT2MS-L on switch 1
+*Jan  1 00:00:23: %DP-6-MASTER: Module in slot 0 has translated to master.
+*Jan  1 00:00:27: %DP-6-POWER_OK: Power 1 ok.
+*Jan  1 00:00:27: %DEV_MONITOR-5-CARD_POWER_ON: The power enough, card in slot 0 will be controlled to power on automatically.
+*Jan  1 00:00:31: %DP-5-PROB: Board probing has completed.
+*Jan  1 00:00:31: %DEV_MONITOR-6-DEVICE_INIT: master role init.
+*Jan  1 00:00:32: %REDUNDANCY-6-STATES_CHANGE: Redundancy states changed: role master, state alone.
+*Jan  1 00:00:32: %SYSMON-5-COLDSTART: System coldstart.
+*Jan  1 00:01:00: %SYS-5-PRIV_AUTH_SUCCESS: Authentication to privilege level 15 from  success.
+*Jan  1 00:01:09: %LINK-3-UPDOWN: Interface GigabitEthernet 0/9, changed state to up.
+*Jan  1 00:01:09: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet 0/9, changed state to up.
+*Jan  1 00:01:09: %LLDP-4-CREATEREM: Port GigabitEthernet 0/9 created one new neighbor, Chassis ID is e05d.54f7.264e, Port ID is Gi0/16.
+*Jan  1 00:01:09: %LINK-3-UPDOWN: Interface GigabitEthernet 0/8, changed state to up.
+*Jan  1 00:01:09: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet 0/8, changed state to up.
+*Jan  1 00:01:09: %LLDP-4-CREATEREM: Port GigabitEthernet 0/8 created one new neighbor, Chassis ID is e05d.54f7.2642, Port ID is Gi0/16.
+*Jan  1 00:01:09: %LINK-3-UPDOWN: Interface GigabitEthernet 0/10, changed state to up.
+*Jan  1 00:01:09: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet 0/10, changed state to up.
+*Jan  1 00:01:09: %LLDP-4-CREATEREM: Port GigabitEthernet 0/10 created one new neighbor, Chassis ID is 9cce.88dc.8e2f, Port ID is Gi0/45.
+*Jan  1 00:01:09: %LINK-3-UPDOWN: Interface GigabitEthernet 0/7, changed state to up.
+*Jan  1 00:01:09: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet 0/7, changed state to up.
+*Jan  1 00:01:10: %LINK-3-UPDOWN: Interface GigabitEthernet 0/1, changed state to up.
+*Jan  1 00:01:10: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet 0/1, changed state to up.
+*Jan  1 00:01:11: %LLDP-4-CREATEREM: Port GigabitEthernet 0/1 created one new neighbor, Chassis ID is 00e0.4ca1.9bda, Port ID is 00e0.4ca1.9bda.
+*Jan  1 00:01:11: %LINK-3-UPDOWN: Interface GigabitEthernet 0/3, changed state to up.
+*Jan  1 00:01:11: %LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet 0/3, changed state to up.
+*Jan  1 00:01:11: %LINEPROTO-5-UPDOWN: Line protocol on Interface VLAN 99, changed state to up.
+*Jan  1 00:01:11: %LLDP-4-CREATEREM: Port GigabitEthernet 0/3 created one new neighbor, Chassis ID is 00e0.4ca1.9ae1, Port ID is 00e0.4ca1.9ae1.
+*Jan  1 00:20:31: %SYSLOG-6-DEBUG_PRINT: The debug print time 20 minutes has expired!
+*Jan  1 00:37:41: %LLDP-4-CREATEREM: Port GigabitEthernet 0/1 created one new neighbor, Chassis ID is 00e0.4ca1.9bda, Port ID is 00e0.4ca1.9bda.
+*Jan  1 00:37:41: %LLDP-4-CREATEREM: Port GigabitEthernet 0/1 created one new neighbor, Chassis ID is 00e0.4ca1.9bda, Port ID is 00e0.4ca1.9bda.
+*Jan  1 01:04:22: %SYS-5-PRIV_AUTH_SUCCESS: Authentication to privilege level 15 from vty0 success by scii.
+*Jan  1 01:43:21: %SYS-5-PRIV_AUTH_SUCCESS: Authentication to privilege level 15 from vty0 success by scii.
+
+099057-CPZY-01-99.57#
