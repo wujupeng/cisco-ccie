@@ -1,0 +1,228 @@
+
+099057-CPZY-01-99.57#
+099057-CPZY-01-99.57#show interface gigabitEthernet 0/10
+Index(dec):10 (hex):a
+GigabitEthernet 0/10 is UP  , line protocol is UP
+  Hardware is Broadcom GigabitEthernet, address is d431.27ff.9b12 (bia d431.27ff.9b12)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Keepalive interval is 10 sec , set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 1970-01-01 00:01:09
+    Time duration since last link state change: 0 days,  1 hours, 48 minutes, 25 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Bridge attributes:
+    Port-type: trunk
+    Native vlan: 1
+    Allowed vlan lists: 1-4094
+    Active vlan lists: 1-4094
+  Rxload is 1/255, Txload is 1/255
+  Input peak rate: 309216158 bits/sec, at 1970-01-01 01:01:23
+  Output peak rate: 386353839 bits/sec, at 1970-01-01 01:42:52
+   10 seconds input rate 2008460 bits/sec, 3282 packets/sec
+   10 seconds output rate 223802 bits/sec, 193 packets/sec
+    71563896 packets input, 7421228179 bytes, 0 no buffer, 0 dropped
+    Received 60719956 broadcasts, 0 runts, 0 giants
+    0 input errors, 0 CRC, 0 frame, 0 overrun, 0 abort
+    1720407 packets output, 1031188220 bytes, 0 underruns , 0 dropped
+    0 output errors, 0 collisions, 0 interface resets
+099057-CPZY-01-99.57#show interface gigabitEthernet 0/8
+Index(dec):8 (hex):8
+GigabitEthernet 0/8 is UP  , line protocol is UP
+  Hardware is Broadcom GigabitEthernet, address is d431.27ff.9b12 (bia d431.27ff.9b12)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Keepalive interval is 10 sec , set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 1970-01-01 00:01:09
+    Time duration since last link state change: 0 days,  1 hours, 48 minutes, 34 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Bridge attributes:
+    Port-type: trunk
+    Native vlan: 1
+    Allowed vlan lists: 1-4094
+    Active vlan lists: 1-4094
+  Rxload is 1/255, Txload is 1/255
+  Input peak rate: 386228939 bits/sec, at 1970-01-01 01:42:52
+  Output peak rate: 308975881 bits/sec, at 1970-01-01 01:01:23
+   10 seconds input rate 16267 bits/sec, 25 packets/sec
+   10 seconds output rate 170511 bits/sec, 168 packets/sec
+    950779 packets input, 827747404 bytes, 0 no buffer, 0 dropped
+    Received 6256 broadcasts, 0 runts, 0 giants
+    0 input errors, 0 CRC, 0 frame, 0 overrun, 0 abort
+    70738822 packets output, 6931021592 bytes, 0 underruns , 0 dropped
+    0 output errors, 0 collisions, 0 interface resets
+099057-CPZY-01-99.57#show interface gigabitEthernet 0/9
+Index(dec):9 (hex):9
+GigabitEthernet 0/9 is UP  , line protocol is UP
+  Hardware is Broadcom GigabitEthernet, address is d431.27ff.9b12 (bia d431.27ff.9b12)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Keepalive interval is 10 sec , set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 1970-01-01 00:01:09
+    Time duration since last link state change: 0 days,  1 hours, 48 minutes, 45 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Bridge attributes:
+    Port-type: trunk
+    Native vlan: 1
+    Allowed vlan lists: 1-4094
+    Active vlan lists: 1-4094
+  Rxload is 1/255, Txload is 1/255
+  Input peak rate: 9771192 bits/sec, at 1970-01-01 01:20:19
+  Output peak rate: 308979029 bits/sec, at 1970-01-01 01:01:23
+   10 seconds input rate 98649 bits/sec, 71 packets/sec
+   10 seconds output rate 271829 bits/sec, 214 packets/sec
+    407936 packets input, 127075135 bytes, 0 no buffer, 0 dropped
+    Received 851 broadcasts, 0 runts, 0 giants
+    0 input errors, 0 CRC, 0 frame, 0 overrun, 0 abort
+    70606614 packets output, 7088446217 bytes, 0 underruns , 0 dropped
+    0 output errors, 0 collisions, 0 interface resets
+099057-CPZY-01-99.57#
+
+
+
+099142_S2906-48GT4MS-L#
+099142_S2906-48GT4MS-L#
+099142_S2906-48GT4MS-L#show interface gigabitEthernet 0/45
+Index(dec):47 (hex):2f
+GigabitEthernet 0/45 is UP  , line protocol is UP
+  Hardware is Broadcom GigabitEthernet, address is 9cce.88dc.8e2f (bia 9cce.88dc.8e2f)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Keepalive interval is 10 sec , set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 1970-05-06 16:11:22
+    Time duration since last link state change: 0 days,  1 hours, 49 minutes, 24 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Bridge attributes:
+    Port-type: trunk
+    Native vlan: 1
+    Allowed vlan lists: 1-4094
+    Active vlan lists: 1-4000
+  Rxload is 1/255, Txload is 1/255
+  Input peak rate: 743070113 bits/sec, at 1970-05-06 15:27:01
+  Output peak rate: 520365110 bits/sec, at 1970-05-06 13:05:28
+   10 seconds input rate 204072 bits/sec, 170 packets/sec
+   10 seconds output rate 884771 bits/sec, 354 packets/sec
+    6241791 packets input, 4888538556 bytes, 0 no buffer, 0 dropped
+    Received 54504 broadcasts, 0 runts, 0 giants
+    0 input errors, 0 CRC, 0 frame, 0 overrun, 0 abort
+    681636775 packets output, 67932496970 bytes, 0 underruns , 96286 dropped
+    0 output errors, 0 collisions, 0 interface resets
+099142_S2906-48GT4MS-L#show interface gigabitEthernet 0/47
+Index(dec):49 (hex):31
+GigabitEthernet 0/47 is UP  , line protocol is UP
+  Hardware is Broadcom GigabitEthernet, address is 9cce.88dc.8e2f (bia 9cce.88dc.8e2f)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Keepalive interval is 10 sec , set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 1970-05-06 02:24:27
+    Time duration since last link state change: 0 days, 15 hours, 36 minutes, 30 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Bridge attributes:
+    Port-type: trunk
+    Native vlan: 1
+    Allowed vlan lists: 1-4094
+    Active vlan lists: 1-4000
+  Rxload is 6/255, Txload is 2/255
+  Input peak rate: 526985336 bits/sec, at 1970-05-06 13:05:28
+  Output peak rate: 1037780823 bits/sec, at 1970-05-06 02:31:16
+   10 seconds input rate 24721018 bits/sec, 3880 packets/sec
+   10 seconds output rate 11567503 bits/sec, 2835 packets/sec
+    914119096 packets input, 192543224339 bytes, 0 no buffer, 0 dropped
+    Received 612379942 broadcasts, 0 runts, 0 giants
+    1 input errors, 1 CRC, 0 frame, 0 overrun, 0 abort
+    425201336 packets output, 555371899719 bytes, 0 underruns , 331074 dropped
+    0 output errors, 0 collisions, 0 interface resets
+099142_S2906-48GT4MS-L#
+
+
+099001-XAA-ZB-CORE#show interface gigabitEthernet 2/0/4
+Index(dec):36 (hex):24
+GigabitEthernet 2/0/4 is UP  , line protocol is UP
+  Hardware is GigabitEthernet, address is 4c49.68fc.4963 (bia 4c49.68fc.4963)
+  Interface address is: no ip address
+  Interface IPv6 address is:
+    No IPv6 address
+  MTU 1500 bytes, BW 1000000 Kbit
+  Encapsulation protocol is Ethernet-II, loopback not set
+  Carrier delay is 2 sec
+  Ethernet attributes:
+    Last link state change time: 2026-11-28 20:08:16
+    Time duration since last link state change: 0 days, 15 hours, 37 minutes,  6 seconds
+    Priority is 0
+    Medium-type is Copper
+    Admin duplex mode is AUTO, oper duplex is Full
+    Admin speed is AUTO, oper speed is 1000M
+    Flow control admin status is OFF, flow control oper status is OFF
+    Admin negotiation mode is OFF, oper negotiation state is ON
+    Storm Control: Broadcast is OFF, Multicast is OFF, Unicast is OFF
+  Bridge attributes:
+    Port-type: trunk
+    Native vlan: 1
+    Allowed vlan lists: 1-4094
+    Active vlan lists: 1-20,30,40,50,60,70,80,90-91,99,118,168
+                       1001-1060
+  Rxload is 3/255, Txload is 2/255
+  Input peak rate: 974565766 bits/sec, at 2026-11-28 20:15:03
+  Output peak rate: 940229735 bits/sec, at 2026-10-28 12:35:39
+   10 seconds input rate 12104567 bits/sec, 1894 packets/sec
+   10 seconds output rate 8470021 bits/sec, 2283 packets/sec
+    34463154004 packets input, 36814743756377 bytes, 0 no buffer, 0 dropped, 0 pause
+    Received 212151883 broadcasts, 0 runts, 0 giants
+    4 input errors, 4 CRC, 0 frame, 0 overrun, 0 abort
+    106002914266 packets output, 26585832403364 bytes, 0 underruns, 0 no buffer, 56127540 dropped, 0 pause
+    0 output errors, 0 collisions, 0 interface resets
+099001-XAA-ZB-CORE#
